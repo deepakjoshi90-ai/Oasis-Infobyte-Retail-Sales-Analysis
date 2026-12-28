@@ -1,7 +1,6 @@
 
 # =====================================================
 # OASIS INFOBYTE - RETAIL SALES DATA ANALYSIS
-# Level 1 - Task 1
 # Author: Deepak Sharma
 # =====================================================
 
