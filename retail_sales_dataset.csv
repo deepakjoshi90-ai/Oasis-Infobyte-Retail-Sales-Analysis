@@ -1,0 +1,1201 @@
+order_id,order_date,customer_id,customer_age,gender,product_name,category,quantity,unit_price,sales,region,payment_method
+ORD00390,2025-01-01,C0012,29,Female,Mixer,Home & Kitchen,1,76.66,76.66,East,Card
+ORD00143,2025-01-01,C0308,45,Female,Sneakers,Clothing,5,65.4,327.0,West,UPI
+ORD00790,2025-01-01,C0006,49,Male,Bookshelf,Furniture,5,122.51,612.55,North,Cash
+ORD00782,2025-01-01,C0011,30,Male,Wireless Mouse,Electronics,2,17.65,35.3,West,Net Banking
+ORD00553,2025-01-01,C0286,52,Female,Office Chair,Furniture,5,131.14,655.7,East,Net Banking
+ORD00662,2025-01-01,C0123,22,Female,Wireless Mouse,Electronics,2,16.35,32.7,East,Net Banking
+ORD01183,2025-01-01,C0052,21,Female,USB Hub,Electronics,1,25.32,25.32,East,Card
+ORD00493,2025-01-01,C0223,24,Male,Jacket,Clothing,1,95.03,95.03,North,Net Banking
+ORD00939,2025-01-02,C0116,34,Male,Keyboard,Electronics,5,34.88,174.4,East,Cash
+ORD00874,2025-01-02,C0037,33,Female,USB Hub,Electronics,2,22.22,44.44,South,Cash
+ORD00491,2025-01-03,C0267,40,Female,Desk Lamp,Furniture,2,36.41,72.82,West,Card
+ORD00681,2025-01-03,C0164,31,Female,Study Desk,Furniture,1,208.89,208.89,West,Cash
+ORD00690,2025-01-04,C0006,31,Male,Headphones,Electronics,1,42.04,42.04,East,Card
+ORD01012,2025-01-04,C0291,20,Male,USB Hub,Electronics,1,22.95,22.95,West,Card
+ORD00279,2025-01-05,C0069,26,Male,Bedsheet,Home & Kitchen,3,31.18,93.54,North,Cash
+ORD00926,2025-01-05,C0065,18,Female,Water Bottle,Home & Kitchen,2,12.05,24.1,East,Net Banking
+ORD00614,2025-01-05,C0063,31,Female,Bookshelf,Furniture,1,122.61,122.61,North,Cash
+ORD00630,2025-01-06,C0101,29,Female,Sneakers,Clothing,1,68.84,68.84,East,Cash
+ORD00570,2025-01-06,C0252,23,Female,Wireless Mouse,Electronics,1,17.99,17.99,East,Cash
+ORD00030,2025-01-06,C0007,18,Male,USB Hub,Electronics,1,22.3,22.3,South,Cash
+ORD00941,2025-01-07,C0133,44,Female,Bookshelf,Furniture,1,115.17,115.17,North,UPI
+ORD00543,2025-01-08,C0276,42,Male,Headphones,Electronics,1,47.09,47.09,South,Net Banking
+ORD00925,2025-01-08,C0230,46,Male,Jeans,Clothing,5,40.21,201.05,East,UPI
+ORD01022,2025-01-08,C0058,31,Male,Jeans,Clothing,2,42.84,85.68,West,Card
+ORD01169,2025-01-09,C0246,32,Male,Headphones,Electronics,5,43.07,215.35,West,Card
+ORD00125,2025-01-09,C0282,33,Male,Jeans,Clothing,5,41.28,206.4,East,Card
+ORD00693,2025-01-09,C0044,32,Male,Jacket,Clothing,1,85.95,85.95,West,Net Banking
+ORD01069,2025-01-09,C0201,24,Female,Jeans,Clothing,2,44.57,89.14,West,Cash
+ORD00916,2025-01-09,C0046,34,Female,USB Hub,Electronics,1,23.69,23.69,West,Card
+ORD00085,2025-01-10,C0148,19,Female,Headphones,Electronics,4,44.94,179.76,East,UPI
+ORD00894,2025-01-11,C0216,32,Male,Wireless Mouse,Electronics,2,17.08,34.16,North,UPI
+ORD00114,2025-01-11,C0246,20,Female,USB Hub,Electronics,1,21.7,21.7,West,Cash
+ORD00060,2025-01-11,C0300,44,Male,Mixer,Home & Kitchen,1,69.86,69.86,North,Net Banking
+ORD01185,2025-01-12,C0178,40,Male,Desk Lamp,Furniture,1,35.91,35.91,North,Net Banking
+ORD00836,2025-01-12,C0347,47,Male,Jacket,Clothing,2,90.23,180.46,South,Net Banking
+ORD01089,2025-01-12,C0213,27,Male,Office Chair,Furniture,4,140.94,563.76,North,Card
+ORD00372,2025-01-12,C0282,40,Female,Jeans,Clothing,1,43.48,43.48,North,Card
+ORD00959,2025-01-13,C0026,40,Male,Desk Lamp,Furniture,1,40.49,40.49,East,Cash
+ORD00070,2025-01-14,C0052,24,Female,Study Desk,Furniture,2,210.9,421.8,South,Cash
+ORD00061,2025-01-14,C0287,20,Male,Sneakers,Clothing,1,61.97,61.97,West,UPI
+ORD00638,2025-01-15,C0130,54,Male,T-Shirt,Clothing,2,15.66,31.32,East,Net Banking
+ORD00146,2025-01-15,C0262,41,Male,Bedsheet,Home & Kitchen,2,30.7,61.4,South,Cash
+ORD00835,2025-01-16,C0232,43,Male,Headphones,Electronics,3,46.26,138.78,West,Card
+ORD00762,2025-01-16,C0298,45,Female,Bookshelf,Furniture,4,123.38,493.52,East,Cash
+ORD01136,2025-01-16,C0172,32,Male,Headphones,Electronics,2,41.99,83.98,North,Net Banking
+ORD01122,2025-01-16,C0162,18,Male,USB Hub,Electronics,1,22.04,22.04,North,Cash
+ORD00685,2025-01-17,C0339,32,Male,Headphones,Electronics,2,48.57,97.14,East,Cash
+ORD01160,2025-01-17,C0058,35,Female,T-Shirt,Clothing,3,14.57,43.71,South,Card
+ORD00080,2025-01-17,C0069,47,Female,Mixer,Home & Kitchen,1,72.32,72.32,East,Card
+ORD00199,2025-01-17,C0320,42,Female,Cookware Set,Home & Kitchen,4,59.63,238.52,North,Net Banking
+ORD00442,2025-01-18,C0217,29,Female,Sneakers,Clothing,1,67.04,67.04,West,Net Banking
+ORD00472,2025-01-18,C0165,23,Male,Jeans,Clothing,1,38.04,38.04,North,Net Banking
+ORD00738,2025-01-18,C0087,35,Female,Mixer,Home & Kitchen,1,68.3,68.3,North,Cash
+ORD00866,2025-01-19,C0036,32,Male,Water Bottle,Home & Kitchen,1,11.28,11.28,East,Cash
+ORD00621,2025-01-19,C0301,45,Male,Jacket,Clothing,4,89.43,357.72,East,Card
+ORD00105,2025-01-19,C0273,24,Female,Office Chair,Furniture,1,142.77,142.77,South,UPI
+ORD00893,2025-01-20,C0130,20,Male,Keyboard,Electronics,3,31.99,95.97,North,Net Banking
+ORD00403,2025-01-20,C0326,44,Male,Jacket,Clothing,5,94.84,474.2,North,UPI
+ORD01176,2025-01-20,C0282,48,Male,Office Chair,Furniture,2,134.91,269.82,North,Cash
+ORD00074,2025-01-21,C0171,45,Female,Mixer,Home & Kitchen,1,73.01,73.01,North,Cash
+ORD00062,2025-01-21,C0043,46,Male,Water Bottle,Home & Kitchen,3,13.25,39.75,West,Net Banking
+ORD00247,2025-01-21,C0263,33,Female,Jeans,Clothing,1,45.79,45.79,South,Net Banking
+ORD00336,2025-01-21,C0165,39,Male,USB Hub,Electronics,4,22.84,91.36,South,Net Banking
+ORD00448,2025-01-21,C0006,39,Female,Bedsheet,Home & Kitchen,3,27.52,82.56,South,Net Banking
+ORD00873,2025-01-21,C0062,26,Female,Wireless Mouse,Electronics,2,18.92,37.84,North,Card
+ORD00954,2025-01-22,C0130,39,Female,Study Desk,Furniture,4,226.8,907.2,East,Card
+ORD00858,2025-01-22,C0180,47,Male,Keyboard,Electronics,1,34.6,34.6,South,Net Banking
+ORD01072,2025-01-22,C0328,23,Female,USB Hub,Electronics,2,24.04,48.08,North,UPI
+ORD00981,2025-01-23,C0033,24,Male,USB Hub,Electronics,2,23.7,47.4,East,Net Banking
+ORD00458,2025-01-23,C0220,46,Female,Wireless Mouse,Electronics,1,16.58,16.58,West,Net Banking
+ORD00816,2025-01-24,C0349,35,Male,Cookware Set,Home & Kitchen,1,60.25,60.25,West,Cash
+ORD00618,2025-01-25,C0238,37,Female,Cookware Set,Home & Kitchen,2,59.67,119.34,West,UPI
+ORD00314,2025-01-25,C0025,25,Male,Water Bottle,Home & Kitchen,2,11.48,22.96,South,Net Banking
+ORD00604,2025-01-25,C0283,32,Male,Bedsheet,Home & Kitchen,1,27.57,27.57,East,Cash
+ORD00098,2025-01-25,C0106,36,Female,Office Chair,Furniture,1,131.06,131.06,West,Card
+ORD00867,2025-01-26,C0061,41,Female,Study Desk,Furniture,4,197.87,791.48,East,UPI
+ORD00607,2025-01-26,C0176,40,Male,Bedsheet,Home & Kitchen,1,28.07,28.07,East,Net Banking
+ORD00649,2025-01-26,C0166,35,Male,Office Chair,Furniture,3,130.55,391.65,North,Cash
+ORD00381,2025-01-26,C0106,28,Male,Bedsheet,Home & Kitchen,2,28.08,56.16,South,Card
+ORD00811,2025-01-26,C0037,37,Male,USB Hub,Electronics,1,25.66,25.66,North,UPI
+ORD00593,2025-01-26,C0233,39,Male,Water Bottle,Home & Kitchen,2,11.35,22.7,East,Net Banking
+ORD00743,2025-01-27,C0305,57,Female,Water Bottle,Home & Kitchen,1,11.99,11.99,West,Net Banking
+ORD00285,2025-01-27,C0050,18,Female,Desk Lamp,Furniture,2,40.5,81.0,North,Net Banking
+ORD00261,2025-01-27,C0181,42,Male,T-Shirt,Clothing,2,15.09,30.18,East,Card
+ORD00485,2025-01-28,C0168,43,Male,Mixer,Home & Kitchen,1,78.92,78.92,East,Net Banking
+ORD00567,2025-01-28,C0229,24,Female,Keyboard,Electronics,1,29.19,29.19,West,Cash
+ORD00253,2025-01-28,C0258,35,Male,Water Bottle,Home & Kitchen,1,12.98,12.98,North,Cash
+ORD00281,2025-01-28,C0184,34,Female,Jacket,Clothing,3,92.38,277.14,East,Card
+ORD00079,2025-01-30,C0168,31,Female,Desk Lamp,Furniture,3,37.83,113.49,South,UPI
+ORD00976,2025-01-30,C0204,54,Female,Sneakers,Clothing,1,67.45,67.45,South,Net Banking
+ORD00197,2025-01-30,C0310,26,Male,Water Bottle,Home & Kitchen,2,13.1,26.2,North,Card
+ORD00429,2025-01-31,C0187,48,Female,T-Shirt,Clothing,3,15.45,46.35,West,Net Banking
+ORD00840,2025-01-31,C0113,25,Male,Mixer,Home & Kitchen,5,77.21,386.05,East,UPI
+ORD00612,2025-01-31,C0267,25,Male,T-Shirt,Clothing,1,13.75,13.75,South,Card
+ORD00896,2025-02-01,C0274,23,Male,Desk Lamp,Furniture,3,38.89,116.67,South,Card
+ORD00759,2025-02-01,C0123,32,Female,Desk Lamp,Furniture,2,41.42,82.84,East,UPI
+ORD00259,2025-02-01,C0292,30,Male,Desk Lamp,Furniture,1,37.89,37.89,North,Net Banking
+ORD01038,2025-02-01,C0052,38,Male,T-Shirt,Clothing,1,13.94,13.94,South,Net Banking
+ORD00013,2025-02-02,C0251,35,Female,Wireless Mouse,Electronics,3,18.03,54.09,West,UPI
+ORD00537,2025-02-02,C0149,35,Male,Desk Lamp,Furniture,1,34.69,34.69,North,Card
+ORD00352,2025-02-02,C0006,47,Male,Jeans,Clothing,2,39.85,79.7,South,Cash
+ORD01103,2025-02-03,C0275,43,Female,Desk Lamp,Furniture,2,38.44,76.88,East,Net Banking
+ORD01050,2025-02-03,C0154,23,Male,Wireless Mouse,Electronics,1,19.3,19.3,South,Card
+ORD00527,2025-02-03,C0347,26,Female,Jacket,Clothing,2,90.56,181.12,East,UPI
+ORD00756,2025-02-03,C0264,27,Male,USB Hub,Electronics,2,24.84,49.68,North,UPI
+ORD00295,2025-02-03,C0256,26,Male,T-Shirt,Clothing,2,16.57,33.14,West,Card
+ORD00526,2025-02-04,C0213,35,Male,USB Hub,Electronics,1,26.63,26.63,East,UPI
+ORD00562,2025-02-04,C0287,20,Female,Sneakers,Clothing,1,63.98,63.98,West,UPI
+ORD00235,2025-02-05,C0061,49,Female,Sneakers,Clothing,2,64.2,128.4,North,Card
+ORD00878,2025-02-05,C0094,25,Female,Office Chair,Furniture,2,131.88,263.76,North,Cash
+ORD00132,2025-02-05,C0141,30,Male,Jeans,Clothing,3,43.5,130.5,North,Card
+ORD00993,2025-02-05,C0299,56,Female,Bookshelf,Furniture,2,122.2,244.4,West,Cash
+ORD00745,2025-02-06,C0280,33,Female,Sneakers,Clothing,1,68.39,68.39,North,UPI
+ORD00177,2025-02-06,C0183,33,Female,USB Hub,Electronics,1,23.83,23.83,East,Net Banking
+ORD00192,2025-02-06,C0086,18,Male,Office Chair,Furniture,3,145.87,437.61,East,Cash
+ORD00423,2025-02-06,C0325,43,Male,Mixer,Home & Kitchen,2,71.74,143.48,West,Card
+ORD01125,2025-02-07,C0275,54,Male,Cookware Set,Home & Kitchen,1,54.14,54.14,North,UPI
+ORD00465,2025-02-07,C0069,19,Female,Water Bottle,Home & Kitchen,1,12.29,12.29,North,Cash
+ORD00599,2025-02-07,C0297,49,Female,USB Hub,Electronics,1,25.86,25.86,North,Cash
+ORD00183,2025-02-07,C0203,29,Female,USB Hub,Electronics,4,24.71,98.84,South,Card
+ORD00103,2025-02-07,C0273,32,Male,Jeans,Clothing,2,46.63,93.26,North,UPI
+ORD01003,2025-02-07,C0078,40,Male,T-Shirt,Clothing,3,16.43,49.29,North,UPI
+ORD00104,2025-02-07,C0201,24,Female,Bedsheet,Home & Kitchen,1,26.72,26.72,South,Cash
+ORD00815,2025-02-08,C0079,23,Male,Jacket,Clothing,1,91.95,91.95,West,UPI
+ORD00084,2025-02-08,C0221,26,Male,Jacket,Clothing,2,93.65,187.3,North,Card
+ORD00124,2025-02-08,C0302,31,Male,Jeans,Clothing,4,45.8,183.2,North,UPI
+ORD01030,2025-02-08,C0299,54,Female,Jacket,Clothing,1,82.47,82.47,West,Card
+ORD01181,2025-02-08,C0137,48,Male,Jacket,Clothing,1,84.0,84.0,East,UPI
+ORD00697,2025-02-09,C0225,55,Male,Mixer,Home & Kitchen,3,74.0,222.0,West,Card
+ORD00917,2025-02-09,C0226,33,Female,Desk Lamp,Furniture,4,39.21,156.84,West,Card
+ORD00289,2025-02-09,C0118,36,Female,Sneakers,Clothing,1,64.91,64.91,West,Net Banking
+ORD00035,2025-02-09,C0163,33,Female,Keyboard,Electronics,3,34.41,103.23,West,Cash
+ORD00667,2025-02-10,C0277,25,Male,Wireless Mouse,Electronics,1,16.51,16.51,West,UPI
+ORD00503,2025-02-10,C0347,47,Female,Mixer,Home & Kitchen,2,75.85,151.7,West,UPI
+ORD01174,2025-02-10,C0201,18,Male,Water Bottle,Home & Kitchen,4,12.17,48.68,West,UPI
+ORD00754,2025-02-10,C0300,18,Female,USB Hub,Electronics,3,24.53,73.59,East,Card
+ORD00640,2025-02-10,C0350,41,Male,Water Bottle,Home & Kitchen,1,12.21,12.21,North,Net Banking
+ORD00440,2025-02-11,C0287,45,Male,Wireless Mouse,Electronics,2,19.29,38.58,West,UPI
+ORD00785,2025-02-11,C0186,31,Female,Jacket,Clothing,2,92.86,185.72,South,Card
+ORD00923,2025-02-11,C0092,54,Female,Jacket,Clothing,1,91.28,91.28,South,Card
+ORD00601,2025-02-11,C0029,43,Male,Desk Lamp,Furniture,2,35.75,71.5,North,Net Banking
+ORD00978,2025-02-11,C0130,41,Female,Wireless Mouse,Electronics,1,19.79,19.79,South,Cash
+ORD01076,2025-02-11,C0200,40,Male,Headphones,Electronics,1,49.25,49.25,East,UPI
+ORD00841,2025-02-12,C0337,56,Female,Cookware Set,Home & Kitchen,3,55.9,167.7,East,UPI
+ORD00694,2025-02-12,C0072,37,Female,Sneakers,Clothing,1,64.76,64.76,South,Card
+ORD01009,2025-02-12,C0089,43,Male,Cookware Set,Home & Kitchen,5,59.29,296.45,West,UPI
+ORD01193,2025-02-12,C0096,31,Female,Desk Lamp,Furniture,2,38.79,77.58,South,Cash
+ORD01023,2025-02-12,C0206,32,Female,Headphones,Electronics,5,49.63,248.15,West,Card
+ORD01184,2025-02-13,C0223,25,Female,Sneakers,Clothing,3,71.18,213.54,West,Net Banking
+ORD01078,2025-02-13,C0344,26,Male,Office Chair,Furniture,2,139.93,279.86,East,Cash
+ORD00856,2025-02-13,C0179,18,Female,Office Chair,Furniture,2,135.49,270.98,East,Cash
+ORD00700,2025-02-14,C0280,43,Female,Bedsheet,Home & Kitchen,3,26.53,79.59,North,Card
+ORD00300,2025-02-15,C0121,41,Female,Jacket,Clothing,1,90.47,90.47,West,Net Banking
+ORD00346,2025-02-15,C0294,31,Female,Mixer,Home & Kitchen,1,80.13,80.13,West,Cash
+ORD00149,2025-02-15,C0046,43,Male,Desk Lamp,Furniture,1,39.78,39.78,South,UPI
+ORD00837,2025-02-16,C0196,18,Female,T-Shirt,Clothing,1,15.6,15.6,South,UPI
+ORD00002,2025-02-16,C0064,35,Male,Bedsheet,Home & Kitchen,2,27.48,54.96,South,Net Banking
+ORD00514,2025-02-17,C0155,35,Male,Desk Lamp,Furniture,2,36.04,72.08,East,UPI
+ORD00222,2025-02-17,C0302,18,Female,Headphones,Electronics,2,43.5,87.0,East,Net Banking
+ORD00611,2025-02-17,C0317,26,Male,Sneakers,Clothing,4,63.54,254.16,East,Net Banking
+ORD00499,2025-02-17,C0262,36,Male,Jeans,Clothing,3,44.43,133.29,South,Net Banking
+ORD00006,2025-02-17,C0198,43,Male,Headphones,Electronics,2,42.75,85.5,North,Net Banking
+ORD00340,2025-02-18,C0035,37,Female,Jacket,Clothing,3,92.35,277.05,East,UPI
+ORD00807,2025-02-18,C0184,32,Female,Water Bottle,Home & Kitchen,3,11.9,35.7,North,UPI
+ORD00462,2025-02-18,C0085,27,Female,Wireless Mouse,Electronics,5,17.33,86.65,East,Net Banking
+ORD00138,2025-02-18,C0032,53,Female,Desk Lamp,Furniture,1,42.16,42.16,North,UPI
+ORD00671,2025-02-18,C0176,31,Female,Desk Lamp,Furniture,1,34.92,34.92,North,Card
+ORD00859,2025-02-18,C0037,39,Male,Bedsheet,Home & Kitchen,4,30.37,121.48,East,UPI
+ORD00911,2025-02-19,C0070,54,Female,Headphones,Electronics,2,43.66,87.32,North,Net Banking
+ORD00481,2025-02-19,C0185,41,Female,Jeans,Clothing,2,46.05,92.1,North,UPI
+ORD00258,2025-02-19,C0196,23,Male,Sneakers,Clothing,3,71.29,213.87,West,Card
+ORD00397,2025-02-19,C0033,49,Male,Keyboard,Electronics,1,29.53,29.53,South,UPI
+ORD00683,2025-02-19,C0286,38,Female,Jeans,Clothing,3,42.34,127.02,West,Net Banking
+ORD00870,2025-02-20,C0192,48,Male,Jeans,Clothing,2,39.63,79.26,East,Card
+ORD00544,2025-02-20,C0252,38,Female,Sneakers,Clothing,2,62.12,124.24,West,Card
+ORD00151,2025-02-20,C0321,39,Male,USB Hub,Electronics,1,25.16,25.16,West,Cash
+ORD00160,2025-02-20,C0167,30,Male,USB Hub,Electronics,3,23.03,69.09,South,UPI
+ORD01006,2025-02-21,C0155,36,Female,Mixer,Home & Kitchen,2,74.21,148.42,North,Card
+ORD00555,2025-02-21,C0250,45,Male,Keyboard,Electronics,2,32.43,64.86,West,Cash
+ORD01190,2025-02-21,C0248,33,Male,Jacket,Clothing,1,77.45,77.45,East,Net Banking
+ORD00045,2025-02-21,C0212,18,Female,Wireless Mouse,Electronics,2,17.85,35.7,East,Card
+ORD00287,2025-02-21,C0047,37,Female,Jeans,Clothing,1,44.15,44.15,South,UPI
+ORD00432,2025-02-21,C0002,34,Male,Desk Lamp,Furniture,1,41.39,41.39,South,Net Banking
+ORD00765,2025-02-21,C0150,27,Male,USB Hub,Electronics,4,26.27,105.08,South,Net Banking
+ORD00780,2025-02-21,C0131,27,Male,Cookware Set,Home & Kitchen,2,50.67,101.34,East,Net Banking
+ORD00510,2025-02-21,C0099,37,Female,Mixer,Home & Kitchen,1,74.85,74.85,North,Net Banking
+ORD00019,2025-02-22,C0278,24,Female,Bookshelf,Furniture,1,123.51,123.51,West,Cash
+ORD00821,2025-02-22,C0007,48,Female,T-Shirt,Clothing,2,14.29,28.58,North,Net Banking
+ORD00354,2025-02-22,C0322,34,Male,USB Hub,Electronics,1,23.57,23.57,West,UPI
+ORD00623,2025-02-23,C0308,32,Female,Jeans,Clothing,2,40.42,80.84,North,UPI
+ORD00459,2025-02-23,C0214,37,Female,Jacket,Clothing,3,83.13,249.39,North,Card
+ORD00773,2025-02-23,C0350,26,Female,Cookware Set,Home & Kitchen,2,54.16,108.32,North,UPI
+ORD00038,2025-02-23,C0324,43,Female,Jeans,Clothing,3,40.67,122.01,East,UPI
+ORD00884,2025-02-24,C0019,42,Male,Bedsheet,Home & Kitchen,2,31.3,62.6,South,UPI
+ORD00361,2025-02-25,C0332,35,Male,Cookware Set,Home & Kitchen,4,60.42,241.68,East,Cash
+ORD00900,2025-02-25,C0024,52,Male,Mixer,Home & Kitchen,3,75.85,227.55,West,Card
+ORD00776,2025-02-26,C0056,49,Male,Mixer,Home & Kitchen,1,80.9,80.9,South,Net Banking
+ORD00039,2025-02-26,C0249,37,Female,Bookshelf,Furniture,1,108.56,108.56,West,UPI
+ORD00983,2025-02-26,C0205,55,Female,Wireless Mouse,Electronics,1,19.87,19.87,East,Net Banking
+ORD00704,2025-02-26,C0345,41,Male,Jacket,Clothing,2,90.05,180.1,South,Net Banking
+ORD00489,2025-02-26,C0306,39,Male,Desk Lamp,Furniture,2,34.92,69.84,South,Net Banking
+ORD00912,2025-02-26,C0308,47,Female,Cookware Set,Home & Kitchen,2,59.35,118.7,North,UPI
+ORD00566,2025-02-27,C0221,38,Male,Jacket,Clothing,2,79.18,158.36,West,Cash
+ORD01048,2025-02-27,C0041,33,Female,Keyboard,Electronics,5,32.85,164.25,West,Cash
+ORD00876,2025-02-27,C0093,37,Male,USB Hub,Electronics,1,24.98,24.98,South,Net Banking
+ORD00794,2025-02-27,C0022,40,Female,Sneakers,Clothing,1,74.35,74.35,East,Cash
+ORD00722,2025-02-28,C0074,33,Male,Keyboard,Electronics,1,29.82,29.82,West,Cash
+ORD00349,2025-02-28,C0119,22,Female,Cookware Set,Home & Kitchen,1,56.03,56.03,North,UPI
+ORD00651,2025-02-28,C0075,28,Female,Water Bottle,Home & Kitchen,2,12.79,25.58,West,Cash
+ORD00445,2025-02-28,C0350,40,Female,T-Shirt,Clothing,3,14.39,43.17,West,Card
+ORD00702,2025-02-28,C0232,29,Female,Bookshelf,Furniture,1,131.23,131.23,West,UPI
+ORD01189,2025-03-01,C0324,20,Female,Jeans,Clothing,2,44.01,88.02,North,Cash
+ORD00637,2025-03-02,C0314,39,Female,Keyboard,Electronics,2,35.78,71.56,West,Card
+ORD00385,2025-03-02,C0331,42,Female,Water Bottle,Home & Kitchen,3,10.88,32.64,West,Cash
+ORD00971,2025-03-03,C0037,35,Female,Mixer,Home & Kitchen,1,73.08,73.08,South,UPI
+ORD00624,2025-03-03,C0254,43,Male,T-Shirt,Clothing,3,14.14,42.42,West,Cash
+ORD00533,2025-03-03,C0167,37,Male,Sneakers,Clothing,5,65.02,325.1,West,Card
+ORD00051,2025-03-04,C0167,38,Female,T-Shirt,Clothing,2,15.39,30.78,East,Net Banking
+ORD00729,2025-03-04,C0119,27,Male,Cookware Set,Home & Kitchen,2,58.62,117.24,North,Net Banking
+ORD00742,2025-03-04,C0130,36,Female,Keyboard,Electronics,1,32.03,32.03,West,UPI
+ORD00732,2025-03-05,C0126,34,Male,Study Desk,Furniture,1,211.07,211.07,East,UPI
+ORD00778,2025-03-05,C0062,39,Female,Sneakers,Clothing,4,69.13,276.52,South,UPI
+ORD00860,2025-03-05,C0091,32,Female,Water Bottle,Home & Kitchen,2,12.0,24.0,West,Net Banking
+ORD00581,2025-03-05,C0154,19,Male,Study Desk,Furniture,1,207.78,207.78,North,UPI
+ORD00271,2025-03-06,C0241,40,Female,Office Chair,Furniture,2,139.27,278.54,West,Cash
+ORD00792,2025-03-06,C0305,28,Female,Bookshelf,Furniture,2,131.21,262.42,South,Cash
+ORD00302,2025-03-06,C0026,32,Male,Sneakers,Clothing,2,61.41,122.82,South,UPI
+ORD00787,2025-03-06,C0217,19,Male,Bedsheet,Home & Kitchen,1,26.1,26.1,South,UPI
+ORD00890,2025-03-06,C0050,46,Female,T-Shirt,Clothing,1,16.11,16.11,South,Net Banking
+ORD00603,2025-03-06,C0261,28,Male,Sneakers,Clothing,2,65.03,130.06,South,Cash
+ORD00161,2025-03-06,C0086,43,Male,Bedsheet,Home & Kitchen,2,28.6,57.2,West,Cash
+ORD00520,2025-03-06,C0098,33,Female,Bedsheet,Home & Kitchen,1,29.86,29.86,South,UPI
+ORD01065,2025-03-06,C0286,32,Female,Jeans,Clothing,3,41.07,123.21,South,Cash
+ORD00753,2025-03-06,C0115,18,Female,Jacket,Clothing,3,94.41,283.23,North,Card
+ORD00221,2025-03-06,C0252,34,Female,Office Chair,Furniture,2,143.01,286.02,North,Card
+ORD00627,2025-03-07,C0297,27,Male,Bookshelf,Furniture,3,112.15,336.45,West,Cash
+ORD00122,2025-03-07,C0345,22,Male,Cookware Set,Home & Kitchen,1,59.89,59.89,South,Card
+ORD00438,2025-03-08,C0111,48,Female,Bookshelf,Furniture,3,119.84,359.52,North,Net Banking
+ORD00041,2025-03-08,C0225,39,Male,Headphones,Electronics,1,42.97,42.97,South,UPI
+ORD00424,2025-03-08,C0089,47,Female,Sneakers,Clothing,2,70.94,141.88,West,Cash
+ORD00684,2025-03-08,C0238,36,Male,Office Chair,Furniture,1,145.79,145.79,East,Card
+ORD00602,2025-03-08,C0175,32,Female,Jeans,Clothing,1,40.89,40.89,East,Net Banking
+ORD01116,2025-03-09,C0127,48,Female,Bedsheet,Home & Kitchen,5,29.43,147.15,South,Cash
+ORD00747,2025-03-09,C0224,32,Male,Jacket,Clothing,1,84.68,84.68,West,Card
+ORD00315,2025-03-09,C0117,26,Male,Cookware Set,Home & Kitchen,1,56.61,56.61,South,UPI
+ORD00110,2025-03-10,C0248,46,Male,USB Hub,Electronics,1,22.18,22.18,North,Cash
+ORD00768,2025-03-10,C0232,44,Female,Mixer,Home & Kitchen,1,80.36,80.36,South,Card
+ORD00534,2025-03-10,C0006,25,Female,Headphones,Electronics,4,45.56,182.24,North,Card
+ORD00196,2025-03-10,C0180,37,Male,Keyboard,Electronics,1,29.48,29.48,North,Net Banking
+ORD00233,2025-03-10,C0153,19,Female,Office Chair,Furniture,1,143.58,143.58,East,Cash
+ORD00297,2025-03-10,C0142,43,Female,Water Bottle,Home & Kitchen,1,10.88,10.88,East,Cash
+ORD00469,2025-03-11,C0048,23,Female,Wireless Mouse,Electronics,2,18.69,37.38,North,Card
+ORD00518,2025-03-11,C0181,41,Male,T-Shirt,Clothing,1,16.68,16.68,South,Cash
+ORD00972,2025-03-11,C0129,25,Male,Jacket,Clothing,1,94.62,94.62,South,Card
+ORD00600,2025-03-11,C0261,26,Female,T-Shirt,Clothing,1,14.98,14.98,North,Card
+ORD00159,2025-03-12,C0141,28,Male,Cookware Set,Home & Kitchen,1,54.62,54.62,South,Net Banking
+ORD00321,2025-03-13,C0116,26,Female,Office Chair,Furniture,1,150.5,150.5,East,Cash
+ORD00606,2025-03-13,C0099,28,Female,USB Hub,Electronics,3,23.4,70.2,South,Cash
+ORD01158,2025-03-13,C0145,26,Female,Sneakers,Clothing,4,66.53,266.12,North,Cash
+ORD00913,2025-03-13,C0040,29,Female,T-Shirt,Clothing,3,16.68,50.04,North,UPI
+ORD00369,2025-03-13,C0304,29,Female,Keyboard,Electronics,1,31.93,31.93,North,Card
+ORD01031,2025-03-13,C0205,51,Male,USB Hub,Electronics,2,24.8,49.6,East,Cash
+ORD00515,2025-03-14,C0140,18,Female,Keyboard,Electronics,1,33.42,33.42,North,Net Banking
+ORD00377,2025-03-14,C0348,40,Male,Cookware Set,Home & Kitchen,3,58.7,176.1,South,Card
+ORD00150,2025-03-14,C0263,23,Female,Study Desk,Furniture,3,228.76,686.28,North,UPI
+ORD00008,2025-03-14,C0274,18,Male,USB Hub,Electronics,1,25.75,25.75,South,Net Banking
+ORD01058,2025-03-14,C0054,40,Male,Keyboard,Electronics,1,32.29,32.29,East,Net Banking
+ORD00063,2025-03-15,C0189,36,Male,Headphones,Electronics,1,45.49,45.49,North,Net Banking
+ORD00945,2025-03-15,C0214,35,Female,Jeans,Clothing,3,44.06,132.18,East,Cash
+ORD00267,2025-03-16,C0079,44,Female,Cookware Set,Home & Kitchen,2,59.58,119.16,North,Net Banking
+ORD00715,2025-03-16,C0023,34,Female,T-Shirt,Clothing,3,14.15,42.45,West,Card
+ORD00947,2025-03-17,C0033,29,Female,Bedsheet,Home & Kitchen,1,29.07,29.07,South,UPI
+ORD00139,2025-03-17,C0134,37,Female,Sneakers,Clothing,1,61.65,61.65,North,Card
+ORD00232,2025-03-17,C0269,33,Female,Wireless Mouse,Electronics,2,19.41,38.82,South,Cash
+ORD00169,2025-03-18,C0266,30,Female,Keyboard,Electronics,3,29.64,88.92,North,UPI
+ORD00428,2025-03-18,C0217,26,Male,T-Shirt,Clothing,5,13.82,69.1,South,UPI
+ORD00710,2025-03-18,C0038,18,Male,Jacket,Clothing,3,93.59,280.77,East,Card
+ORD00895,2025-03-18,C0148,32,Female,Jacket,Clothing,2,90.52,181.04,East,Card
+ORD00563,2025-03-18,C0300,39,Female,Cookware Set,Home & Kitchen,1,60.1,60.1,South,Net Banking
+ORD00175,2025-03-19,C0273,33,Female,Wireless Mouse,Electronics,4,18.76,75.04,North,Card
+ORD01045,2025-03-19,C0101,37,Male,Bookshelf,Furniture,4,117.53,470.12,West,Net Banking
+ORD00357,2025-03-19,C0070,29,Female,Jacket,Clothing,3,85.82,257.46,West,Net Banking
+ORD00283,2025-03-20,C0070,27,Male,T-Shirt,Clothing,4,14.75,59.0,East,Cash
+ORD00216,2025-03-20,C0136,34,Female,Bookshelf,Furniture,3,111.46,334.38,North,Cash
+ORD00659,2025-03-20,C0323,18,Male,Jeans,Clothing,4,43.7,174.8,East,Cash
+ORD01091,2025-03-20,C0348,39,Male,Headphones,Electronics,3,48.35,145.05,South,Cash
+ORD01008,2025-03-21,C0088,23,Male,Sneakers,Clothing,1,69.13,69.13,West,UPI
+ORD00550,2025-03-22,C0236,30,Male,Jeans,Clothing,3,41.84,125.52,North,Card
+ORD00541,2025-03-22,C0290,41,Female,T-Shirt,Clothing,1,13.58,13.58,North,Cash
+ORD00584,2025-03-22,C0052,50,Male,Wireless Mouse,Electronics,1,18.54,18.54,East,Net Banking
+ORD00412,2025-03-22,C0140,35,Female,Jeans,Clothing,1,46.5,46.5,North,UPI
+ORD00834,2025-03-22,C0239,18,Male,Mixer,Home & Kitchen,1,80.46,80.46,North,UPI
+ORD00942,2025-03-22,C0175,34,Male,Water Bottle,Home & Kitchen,1,10.83,10.83,South,Cash
+ORD00930,2025-03-22,C0067,32,Female,USB Hub,Electronics,1,26.88,26.88,North,Cash
+ORD00953,2025-03-23,C0282,46,Male,Bedsheet,Home & Kitchen,2,31.0,62.0,South,Card
+ORD00420,2025-03-23,C0233,38,Female,Mixer,Home & Kitchen,3,70.28,210.84,North,Card
+ORD00724,2025-03-23,C0038,41,Female,Bedsheet,Home & Kitchen,2,26.12,52.24,West,UPI
+ORD00003,2025-03-24,C0301,34,Male,Desk Lamp,Furniture,2,34.73,69.46,North,Net Banking
+ORD00625,2025-03-24,C0179,29,Male,Desk Lamp,Furniture,2,41.24,82.48,East,UPI
+ORD00733,2025-03-24,C0014,26,Male,USB Hub,Electronics,3,24.88,74.64,East,Net Banking
+ORD00506,2025-03-24,C0148,57,Female,Cookware Set,Home & Kitchen,1,55.2,55.2,North,UPI
+ORD00540,2025-03-24,C0069,34,Male,Cookware Set,Home & Kitchen,2,60.73,121.46,West,Card
+ORD00921,2025-03-24,C0247,23,Female,Sneakers,Clothing,3,71.9,215.7,South,Net Banking
+ORD00505,2025-03-25,C0081,32,Female,Bedsheet,Home & Kitchen,2,26.15,52.3,East,Cash
+ORD00024,2025-03-26,C0192,25,Female,Mixer,Home & Kitchen,1,76.66,76.66,South,Net Banking
+ORD01004,2025-03-26,C0054,47,Female,Headphones,Electronics,5,50.03,250.15,South,Cash
+ORD00901,2025-03-26,C0098,18,Female,Sneakers,Clothing,2,74.14,148.28,South,UPI
+ORD01171,2025-03-28,C0058,43,Male,T-Shirt,Clothing,1,16.31,16.31,West,Net Banking
+ORD00549,2025-03-28,C0178,41,Female,Jacket,Clothing,1,84.43,84.43,West,Card
+ORD00746,2025-03-28,C0072,32,Female,Wireless Mouse,Electronics,3,19.83,59.49,West,Cash
+ORD00687,2025-03-28,C0317,18,Male,Wireless Mouse,Electronics,2,18.34,36.68,South,Card
+ORD00719,2025-03-29,C0195,20,Female,Water Bottle,Home & Kitchen,1,11.63,11.63,North,Net Banking
+ORD00934,2025-03-29,C0282,34,Female,Cookware Set,Home & Kitchen,3,50.45,151.35,South,Net Banking
+ORD00523,2025-03-29,C0117,34,Female,Jeans,Clothing,2,39.75,79.5,North,Cash
+ORD00303,2025-03-29,C0124,20,Female,USB Hub,Electronics,1,21.77,21.77,West,Card
+ORD00825,2025-03-30,C0340,19,Male,Bedsheet,Home & Kitchen,3,30.62,91.86,West,Card
+ORD00708,2025-03-30,C0005,44,Female,Jacket,Clothing,1,76.67,76.67,East,UPI
+ORD00128,2025-03-30,C0205,27,Male,Bedsheet,Home & Kitchen,1,29.84,29.84,South,UPI
+ORD00476,2025-03-30,C0117,36,Male,Wireless Mouse,Electronics,2,17.59,35.18,West,Card
+ORD01163,2025-03-30,C0200,25,Male,USB Hub,Electronics,1,23.67,23.67,South,UPI
+ORD00108,2025-03-30,C0117,38,Female,Bookshelf,Furniture,2,126.04,252.08,North,Net Banking
+ORD00622,2025-03-30,C0313,29,Male,Jacket,Clothing,2,88.83,177.66,South,Card
+ORD01120,2025-03-30,C0264,28,Male,Headphones,Electronics,3,47.84,143.52,East,UPI
+ORD00081,2025-03-30,C0195,32,Male,Headphones,Electronics,3,46.81,140.43,West,Net Banking
+ORD00672,2025-03-31,C0154,47,Male,Cookware Set,Home & Kitchen,2,60.4,120.8,West,Card
+ORD00406,2025-03-31,C0311,39,Female,Study Desk,Furniture,1,216.16,216.16,North,Net Banking
+ORD00846,2025-04-01,C0034,37,Female,Bedsheet,Home & Kitchen,1,26.74,26.74,North,UPI
+ORD00532,2025-04-01,C0191,31,Male,Bedsheet,Home & Kitchen,3,29.86,89.58,South,Cash
+ORD00037,2025-04-01,C0295,66,Male,Bookshelf,Furniture,1,127.69,127.69,West,UPI
+ORD00573,2025-04-02,C0114,19,Male,Jacket,Clothing,2,78.14,156.28,West,UPI
+ORD00592,2025-04-02,C0166,41,Female,Study Desk,Furniture,2,209.24,418.48,North,UPI
+ORD00784,2025-04-02,C0080,34,Female,Cookware Set,Home & Kitchen,5,53.21,266.05,West,UPI
+ORD00112,2025-04-03,C0339,54,Male,Cookware Set,Home & Kitchen,4,55.0,220.0,North,Card
+ORD00119,2025-04-03,C0184,39,Female,Mixer,Home & Kitchen,2,76.63,153.26,East,Cash
+ORD00433,2025-04-03,C0046,57,Male,Headphones,Electronics,1,50.26,50.26,West,UPI
+ORD00384,2025-04-04,C0137,35,Female,T-Shirt,Clothing,2,16.63,33.26,North,Net Banking
+ORD00767,2025-04-04,C0206,43,Male,Jeans,Clothing,3,39.8,119.4,West,Cash
+ORD00168,2025-04-04,C0189,53,Male,Jacket,Clothing,3,85.93,257.79,South,Card
+ORD00577,2025-04-05,C0118,18,Female,Jacket,Clothing,1,81.46,81.46,South,Net Banking
+ORD00284,2025-04-05,C0190,18,Female,Water Bottle,Home & Kitchen,3,13.41,40.23,East,Cash
+ORD00933,2025-04-05,C0019,22,Male,Jacket,Clothing,3,77.16,231.48,West,Card
+ORD00946,2025-04-06,C0115,37,Male,Cookware Set,Home & Kitchen,1,58.0,58.0,East,UPI
+ORD00748,2025-04-06,C0016,29,Male,Study Desk,Furniture,2,219.17,438.34,East,UPI
+ORD01117,2025-04-06,C0109,34,Female,Desk Lamp,Furniture,3,40.4,121.2,South,Card
+ORD00229,2025-04-07,C0105,22,Male,Mixer,Home & Kitchen,4,69.81,279.24,South,UPI
+ORD00848,2025-04-07,C0186,40,Female,Headphones,Electronics,1,47.11,47.11,West,Card
+ORD00309,2025-04-07,C0017,36,Male,Desk Lamp,Furniture,2,37.75,75.5,West,Net Banking
+ORD00982,2025-04-07,C0098,47,Male,Bookshelf,Furniture,2,124.58,249.16,West,UPI
+ORD00587,2025-04-08,C0337,24,Female,Cookware Set,Home & Kitchen,2,59.97,119.94,East,Net Banking
+ORD00698,2025-04-09,C0021,34,Female,Bookshelf,Furniture,3,120.7,362.1,East,Net Banking
+ORD00174,2025-04-09,C0158,26,Male,Study Desk,Furniture,2,203.54,407.08,West,UPI
+ORD00484,2025-04-09,C0085,33,Male,Office Chair,Furniture,1,152.79,152.79,North,Cash
+ORD00944,2025-04-10,C0217,37,Female,Cookware Set,Home & Kitchen,1,54.68,54.68,West,Cash
+ORD00920,2025-04-10,C0258,21,Female,Jeans,Clothing,2,44.7,89.4,West,Cash
+ORD00217,2025-04-10,C0281,53,Female,Bedsheet,Home & Kitchen,1,31.09,31.09,South,Card
+ORD00219,2025-04-10,C0248,23,Male,Headphones,Electronics,1,41.76,41.76,North,UPI
+ORD00666,2025-04-10,C0348,32,Female,Bedsheet,Home & Kitchen,1,27.09,27.09,North,Cash
+ORD00628,2025-04-10,C0193,35,Male,Keyboard,Electronics,2,32.99,65.98,South,Net Banking
+ORD00641,2025-04-10,C0009,22,Female,Wireless Mouse,Electronics,2,18.1,36.2,North,Net Banking
+ORD00723,2025-04-11,C0145,25,Female,Desk Lamp,Furniture,2,36.66,73.32,West,Cash
+ORD01049,2025-04-11,C0254,37,Male,Wireless Mouse,Electronics,2,18.1,36.2,South,Net Banking
+ORD00931,2025-04-11,C0269,52,Female,Headphones,Electronics,5,47.48,237.4,East,UPI
+ORD01029,2025-04-11,C0155,30,Female,Sneakers,Clothing,1,64.4,64.4,West,UPI
+ORD01066,2025-04-11,C0185,35,Male,Jeans,Clothing,2,46.19,92.38,North,Net Banking
+ORD00358,2025-04-12,C0231,30,Male,Bedsheet,Home & Kitchen,1,30.99,30.99,West,Cash
+ORD00525,2025-04-12,C0001,28,Female,Jeans,Clothing,1,44.62,44.62,East,Card
+ORD00580,2025-04-13,C0309,38,Female,Bedsheet,Home & Kitchen,3,30.81,92.43,South,Cash
+ORD00548,2025-04-14,C0180,32,Male,Cookware Set,Home & Kitchen,3,57.28,171.84,South,Cash
+ORD00608,2025-04-14,C0248,40,Male,Cookware Set,Home & Kitchen,3,57.8,173.4,South,Net Banking
+ORD00331,2025-04-15,C0289,29,Female,Office Chair,Furniture,1,154.87,154.87,West,UPI
+ORD01133,2025-04-15,C0243,36,Male,Study Desk,Furniture,4,219.27,877.08,North,UPI
+ORD00241,2025-04-16,C0109,33,Male,Jacket,Clothing,1,80.96,80.96,East,Cash
+ORD00335,2025-04-16,C0347,26,Male,Sneakers,Clothing,3,62.19,186.57,North,UPI
+ORD00726,2025-04-17,C0293,45,Female,Mixer,Home & Kitchen,2,80.02,160.04,North,Net Banking
+ORD00257,2025-04-18,C0119,53,Male,Water Bottle,Home & Kitchen,2,11.57,23.14,South,Cash
+ORD00118,2025-04-18,C0067,45,Female,T-Shirt,Clothing,2,16.26,32.52,North,UPI
+ORD00521,2025-04-19,C0190,42,Female,Mixer,Home & Kitchen,1,72.6,72.6,West,UPI
+ORD00909,2025-04-19,C0288,27,Female,Headphones,Electronics,4,43.38,173.52,North,Net Banking
+ORD00633,2025-04-19,C0097,35,Female,Headphones,Electronics,1,40.9,40.9,East,Net Banking
+ORD00644,2025-04-20,C0217,25,Male,Wireless Mouse,Electronics,2,17.38,34.76,East,UPI
+ORD00328,2025-04-20,C0216,34,Female,Bookshelf,Furniture,1,127.23,127.23,West,Cash
+ORD00067,2025-04-20,C0091,47,Male,Bedsheet,Home & Kitchen,2,29.51,59.02,North,UPI
+ORD00147,2025-04-21,C0258,33,Male,T-Shirt,Clothing,4,14.71,58.84,West,Cash
+ORD00736,2025-04-21,C0176,25,Female,Office Chair,Furniture,5,160.47,802.35,East,Cash
+ORD00058,2025-04-21,C0191,18,Female,Office Chair,Furniture,4,155.42,621.68,North,Net Banking
+ORD01126,2025-04-22,C0279,27,Male,Mixer,Home & Kitchen,2,77.79,155.58,East,Net Banking
+ORD00711,2025-04-23,C0194,31,Female,Wireless Mouse,Electronics,1,18.71,18.71,South,UPI
+ORD00850,2025-04-23,C0345,40,Female,Jeans,Clothing,1,39.24,39.24,West,Cash
+ORD01017,2025-04-23,C0171,53,Female,Office Chair,Furniture,3,134.84,404.52,West,UPI
+ORD00535,2025-04-23,C0261,18,Male,Mixer,Home & Kitchen,1,68.9,68.9,North,Net Banking
+ORD00957,2025-04-24,C0135,18,Male,Mixer,Home & Kitchen,2,77.84,155.68,South,Net Banking
+ORD00201,2025-04-24,C0070,49,Male,Cookware Set,Home & Kitchen,1,52.96,52.96,East,Net Banking
+ORD00888,2025-04-24,C0162,18,Male,T-Shirt,Clothing,2,14.93,29.86,West,Net Banking
+ORD00474,2025-04-24,C0280,25,Male,USB Hub,Electronics,1,23.89,23.89,East,Cash
+ORD00663,2025-04-24,C0193,35,Male,USB Hub,Electronics,2,26.06,52.12,East,UPI
+ORD00948,2025-04-24,C0221,28,Male,Water Bottle,Home & Kitchen,2,13.41,26.82,South,Cash
+ORD01047,2025-04-25,C0258,33,Female,Headphones,Electronics,2,43.86,87.72,South,UPI
+ORD01195,2025-04-25,C0047,54,Male,USB Hub,Electronics,1,23.64,23.64,East,Card
+ORD00007,2025-04-25,C0295,37,Female,T-Shirt,Clothing,3,16.16,48.48,North,Cash
+ORD01115,2025-04-26,C0213,30,Female,Sneakers,Clothing,1,75.98,75.98,South,UPI
+ORD00027,2025-04-26,C0144,39,Female,Jeans,Clothing,3,43.91,131.73,East,Cash
+ORD00115,2025-04-26,C0083,37,Female,Sneakers,Clothing,4,70.08,280.32,East,Cash
+ORD00766,2025-04-26,C0289,46,Female,Water Bottle,Home & Kitchen,1,13.43,13.43,North,Cash
+ORD00565,2025-04-26,C0347,21,Female,Desk Lamp,Furniture,1,40.01,40.01,South,UPI
+ORD01097,2025-04-26,C0084,38,Male,Jeans,Clothing,3,38.83,116.49,North,Cash
+ORD00113,2025-04-27,C0104,41,Female,Water Bottle,Home & Kitchen,3,12.39,37.17,East,Card
+ORD00364,2025-04-27,C0085,33,Female,Keyboard,Electronics,1,32.62,32.62,West,Net Banking
+ORD01114,2025-04-27,C0128,18,Male,Jacket,Clothing,2,88.83,177.66,East,Cash
+ORD00101,2025-04-28,C0001,39,Female,Headphones,Electronics,1,49.16,49.16,South,Net Banking
+ORD00701,2025-04-29,C0042,30,Male,Mixer,Home & Kitchen,3,79.86,239.58,North,Card
+ORD00795,2025-04-29,C0209,18,Male,Mixer,Home & Kitchen,1,83.71,83.71,East,Net Banking
+ORD00770,2025-04-29,C0181,18,Male,Desk Lamp,Furniture,3,34.54,103.62,East,Card
+ORD00431,2025-04-30,C0123,18,Male,Keyboard,Electronics,1,31.57,31.57,North,Cash
+ORD00310,2025-04-30,C0164,34,Female,Study Desk,Furniture,2,208.3,416.6,North,UPI
+ORD00264,2025-04-30,C0102,18,Male,T-Shirt,Clothing,2,14.86,29.72,North,Net Banking
+ORD00339,2025-04-30,C0303,40,Female,Jeans,Clothing,1,40.12,40.12,West,Net Banking
+ORD00529,2025-05-01,C0309,46,Male,Keyboard,Electronics,3,31.89,95.67,North,Net Banking
+ORD00875,2025-05-01,C0229,31,Female,Headphones,Electronics,1,49.97,49.97,North,Card
+ORD00660,2025-05-01,C0129,46,Female,Mixer,Home & Kitchen,1,71.87,71.87,East,Card
+ORD01143,2025-05-01,C0203,47,Female,Jeans,Clothing,2,39.6,79.2,North,Card
+ORD00865,2025-05-02,C0278,24,Female,Study Desk,Furniture,4,211.49,845.96,East,UPI
+ORD01074,2025-05-02,C0118,35,Male,Headphones,Electronics,5,45.52,227.6,North,Card
+ORD01200,2025-05-02,C0006,28,Male,Water Bottle,Home & Kitchen,1,11.54,11.54,East,Net Banking
+ORD00252,2025-05-02,C0047,19,Female,Mixer,Home & Kitchen,1,70.99,70.99,South,UPI
+ORD00492,2025-05-03,C0093,18,Female,Water Bottle,Home & Kitchen,3,12.8,38.4,North,Cash
+ORD00293,2025-05-03,C0028,48,Female,USB Hub,Electronics,5,21.69,108.45,East,Card
+ORD00674,2025-05-03,C0021,30,Male,USB Hub,Electronics,3,22.97,68.91,North,Card
+ORD01170,2025-05-03,C0249,47,Female,Bookshelf,Furniture,2,133.37,266.74,West,Cash
+ORD00422,2025-05-03,C0114,27,Female,T-Shirt,Clothing,1,13.54,13.54,North,Net Banking
+ORD00353,2025-05-04,C0013,31,Male,Jeans,Clothing,2,45.78,91.56,South,Card
+ORD00355,2025-05-04,C0293,24,Male,Wireless Mouse,Electronics,3,17.72,53.16,East,UPI
+ORD00304,2025-05-04,C0212,22,Female,Study Desk,Furniture,1,193.15,193.15,South,Net Banking
+ORD00879,2025-05-05,C0298,18,Male,Sneakers,Clothing,2,74.54,149.08,East,Card
+ORD00477,2025-05-05,C0068,34,Female,T-Shirt,Clothing,3,14.02,42.06,South,Cash
+ORD00675,2025-05-06,C0134,41,Male,Water Bottle,Home & Kitchen,1,13.2,13.2,North,UPI
+ORD00536,2025-05-06,C0005,41,Male,Jeans,Clothing,1,40.37,40.37,North,Net Banking
+ORD00480,2025-05-07,C0044,30,Female,Office Chair,Furniture,2,149.53,299.06,East,Cash
+ORD00089,2025-05-07,C0178,29,Male,Jacket,Clothing,1,77.27,77.27,West,Net Banking
+ORD01052,2025-05-08,C0221,26,Male,Desk Lamp,Furniture,2,37.37,74.74,East,UPI
+ORD00980,2025-05-08,C0330,31,Female,Office Chair,Furniture,1,146.45,146.45,East,Cash
+ORD00713,2025-05-09,C0183,37,Male,Sneakers,Clothing,2,64.46,128.92,East,UPI
+ORD00889,2025-05-09,C0290,54,Male,Headphones,Electronics,1,44.67,44.67,South,Cash
+ORD00761,2025-05-11,C0253,30,Male,Headphones,Electronics,3,47.38,142.14,North,Card
+ORD01024,2025-05-11,C0349,18,Female,Jeans,Clothing,1,41.52,41.52,South,UPI
+ORD00178,2025-05-12,C0120,44,Female,Desk Lamp,Furniture,1,37.19,37.19,South,UPI
+ORD01124,2025-05-12,C0094,42,Male,Keyboard,Electronics,1,30.34,30.34,North,Cash
+ORD00392,2025-05-12,C0272,18,Female,Mixer,Home & Kitchen,3,70.9,212.7,West,UPI
+ORD00204,2025-05-12,C0254,38,Female,Desk Lamp,Furniture,2,34.95,69.9,East,Card
+ORD00275,2025-05-12,C0037,29,Female,Sneakers,Clothing,1,61.89,61.89,South,UPI
+ORD00072,2025-05-12,C0196,41,Male,Jacket,Clothing,2,90.28,180.56,West,Cash
+ORD00994,2025-05-12,C0103,33,Male,Mixer,Home & Kitchen,1,83.2,83.2,East,Net Banking
+ORD00342,2025-05-12,C0069,33,Male,Sneakers,Clothing,1,70.1,70.1,South,UPI
+ORD01132,2025-05-13,C0178,34,Male,Keyboard,Electronics,3,32.42,97.26,East,Net Banking
+ORD00054,2025-05-13,C0337,45,Female,USB Hub,Electronics,1,22.43,22.43,East,Card
+ORD00809,2025-05-13,C0219,41,Male,Bedsheet,Home & Kitchen,2,28.38,56.76,West,Cash
+ORD00696,2025-05-13,C0267,39,Male,Study Desk,Furniture,1,216.57,216.57,East,Net Banking
+ORD00082,2025-05-14,C0326,41,Male,Keyboard,Electronics,2,31.18,62.36,East,Net Banking
+ORD00737,2025-05-14,C0309,23,Female,Jacket,Clothing,3,78.82,236.46,West,Cash
+ORD00751,2025-05-15,C0313,36,Male,Mixer,Home & Kitchen,1,72.91,72.91,North,Card
+ORD01096,2025-05-15,C0179,27,Female,Desk Lamp,Furniture,1,37.74,37.74,South,UPI
+ORD00320,2025-05-15,C0293,24,Female,Study Desk,Furniture,2,202.72,405.44,East,Card
+ORD00582,2025-05-15,C0038,38,Female,Office Chair,Furniture,1,153.76,153.76,West,Net Banking
+ORD00951,2025-05-15,C0169,28,Female,Water Bottle,Home & Kitchen,1,12.15,12.15,North,UPI
+ORD00193,2025-05-16,C0309,27,Male,Study Desk,Furniture,2,194.47,388.94,North,Card
+ORD00629,2025-05-16,C0080,35,Female,Headphones,Electronics,1,47.85,47.85,West,Net Banking
+ORD00810,2025-05-16,C0303,23,Female,Jeans,Clothing,4,41.25,165.0,West,Card
+ORD00557,2025-05-17,C0161,37,Male,T-Shirt,Clothing,2,16.18,32.36,East,Net Banking
+ORD01167,2025-05-17,C0146,29,Male,Mixer,Home & Kitchen,2,77.8,155.6,West,Net Banking
+ORD00190,2025-05-17,C0236,30,Female,Mixer,Home & Kitchen,2,71.96,143.92,North,Card
+ORD01007,2025-05-18,C0183,19,Male,Headphones,Electronics,3,47.62,142.86,North,Cash
+ORD00195,2025-05-18,C0204,38,Female,T-Shirt,Clothing,2,13.63,27.26,West,UPI
+ORD00854,2025-05-18,C0227,18,Female,Headphones,Electronics,5,45.28,226.4,East,Net Banking
+ORD00127,2025-05-18,C0117,39,Female,Headphones,Electronics,2,41.8,83.6,North,Card
+ORD00833,2025-05-18,C0226,39,Male,Headphones,Electronics,1,43.18,43.18,North,Net Banking
+ORD00209,2025-05-19,C0149,50,Female,Mixer,Home & Kitchen,3,76.42,229.26,North,Cash
+ORD00576,2025-05-19,C0181,34,Male,Bedsheet,Home & Kitchen,3,27.93,83.79,East,Net Banking
+ORD00231,2025-05-19,C0237,46,Female,Bedsheet,Home & Kitchen,3,26.51,79.53,South,Net Banking
+ORD00322,2025-05-19,C0105,29,Male,Water Bottle,Home & Kitchen,2,13.35,26.7,West,Net Banking
+ORD00970,2025-05-19,C0267,43,Male,Sneakers,Clothing,4,72.76,291.04,East,Card
+ORD00407,2025-05-19,C0145,33,Female,Bookshelf,Furniture,2,129.52,259.04,South,Net Banking
+ORD00046,2025-05-19,C0278,41,Male,Desk Lamp,Furniture,3,36.68,110.04,West,Card
+ORD01075,2025-05-20,C0168,28,Male,Bedsheet,Home & Kitchen,2,31.21,62.42,South,Cash
+ORD00245,2025-05-20,C0273,32,Female,Bedsheet,Home & Kitchen,5,30.64,153.2,North,Card
+ORD00591,2025-05-20,C0021,29,Female,Wireless Mouse,Electronics,2,17.21,34.42,West,Card
+ORD00966,2025-05-21,C0071,23,Female,Jacket,Clothing,2,86.75,173.5,South,Card
+ORD01090,2025-05-21,C0243,18,Male,Headphones,Electronics,1,47.43,47.43,South,Cash
+ORD00796,2025-05-21,C0259,23,Male,Jacket,Clothing,1,89.91,89.91,North,Cash
+ORD00386,2025-05-22,C0008,33,Female,T-Shirt,Clothing,3,15.84,47.52,South,UPI
+ORD01166,2025-05-24,C0312,30,Male,Jeans,Clothing,1,44.78,44.78,East,Card
+ORD00106,2025-05-24,C0102,23,Female,Desk Lamp,Furniture,2,34.21,68.42,North,UPI
+ORD00691,2025-05-25,C0042,33,Male,Desk Lamp,Furniture,1,35.35,35.35,East,Net Banking
+ORD01042,2025-05-25,C0044,62,Female,Wireless Mouse,Electronics,2,17.31,34.62,South,Card
+ORD00095,2025-05-25,C0304,41,Female,Jeans,Clothing,1,45.99,45.99,East,Card
+ORD00885,2025-05-25,C0052,36,Male,Jeans,Clothing,1,38.09,38.09,South,Cash
+ORD00170,2025-05-26,C0346,42,Male,Water Bottle,Home & Kitchen,5,11.16,55.8,West,Card
+ORD00656,2025-05-26,C0226,37,Male,Office Chair,Furniture,2,159.94,319.88,South,Cash
+ORD01015,2025-05-26,C0202,43,Male,Sneakers,Clothing,1,75.49,75.49,West,Net Banking
+ORD00237,2025-05-27,C0222,26,Female,Bedsheet,Home & Kitchen,1,30.42,30.42,North,UPI
+ORD00556,2025-05-27,C0151,31,Female,Office Chair,Furniture,1,136.63,136.63,West,Cash
+ORD00610,2025-05-28,C0206,35,Male,Keyboard,Electronics,4,30.84,123.36,West,Card
+ORD00332,2025-05-28,C0140,20,Male,Wireless Mouse,Electronics,1,17.24,17.24,North,UPI
+ORD00068,2025-05-28,C0341,36,Female,Jacket,Clothing,2,78.73,157.46,North,Card
+ORD01083,2025-05-28,C0036,32,Male,Jacket,Clothing,2,95.17,190.34,South,Cash
+ORD00371,2025-05-29,C0153,31,Female,Headphones,Electronics,4,49.91,199.64,East,Card
+ORD00475,2025-05-29,C0203,45,Female,Mixer,Home & Kitchen,3,75.86,227.58,South,Card
+ORD00121,2025-05-29,C0231,37,Female,Jeans,Clothing,1,46.02,46.02,South,UPI
+ORD00011,2025-05-30,C0288,40,Female,Headphones,Electronics,4,42.82,171.28,West,Card
+ORD00389,2025-05-30,C0296,36,Male,Bookshelf,Furniture,1,127.56,127.56,North,Card
+ORD00496,2025-05-30,C0283,29,Male,Jeans,Clothing,2,41.79,83.58,North,Net Banking
+ORD00157,2025-05-30,C0102,27,Male,Jeans,Clothing,1,45.34,45.34,South,UPI
+ORD00830,2025-05-30,C0168,51,Male,Desk Lamp,Furniture,3,41.27,123.81,South,Card
+ORD01150,2025-05-31,C0010,40,Female,Headphones,Electronics,1,50.21,50.21,West,UPI
+ORD00783,2025-05-31,C0321,56,Male,Keyboard,Electronics,3,31.0,93.0,West,Card
+ORD00409,2025-06-01,C0228,25,Male,Headphones,Electronics,1,44.56,44.56,North,UPI
+ORD00547,2025-06-01,C0028,49,Female,Sneakers,Clothing,2,65.54,131.08,West,UPI
+ORD00288,2025-06-01,C0150,53,Female,Bookshelf,Furniture,2,115.38,230.76,South,Card
+ORD00522,2025-06-02,C0078,38,Female,USB Hub,Electronics,4,21.9,87.6,South,Net Banking
+ORD00725,2025-06-02,C0029,36,Female,Jeans,Clothing,1,46.42,46.42,West,Card
+ORD00053,2025-06-02,C0256,37,Female,Jacket,Clothing,3,89.05,267.15,West,Net Banking
+ORD00164,2025-06-02,C0251,22,Male,Mixer,Home & Kitchen,1,79.86,79.86,North,Net Banking
+ORD00212,2025-06-03,C0085,33,Female,Sneakers,Clothing,1,70.07,70.07,East,UPI
+ORD00987,2025-06-03,C0079,34,Female,Bedsheet,Home & Kitchen,2,27.26,54.52,East,Net Banking
+ORD00326,2025-06-03,C0247,24,Male,Jeans,Clothing,1,40.93,40.93,East,UPI
+ORD00803,2025-06-03,C0053,23,Female,Office Chair,Furniture,1,143.92,143.92,South,Cash
+ORD00359,2025-06-03,C0246,20,Female,Jacket,Clothing,1,78.31,78.31,South,UPI
+ORD00414,2025-06-03,C0108,48,Female,Jacket,Clothing,2,93.91,187.82,South,Card
+ORD00375,2025-06-04,C0021,60,Female,T-Shirt,Clothing,2,14.63,29.26,West,UPI
+ORD00750,2025-06-04,C0347,28,Male,Jeans,Clothing,2,39.59,79.18,South,UPI
+ORD00482,2025-06-04,C0185,45,Female,Jacket,Clothing,1,93.62,93.62,North,Card
+ORD00163,2025-06-05,C0268,42,Female,T-Shirt,Clothing,1,15.72,15.72,East,Net Banking
+ORD00447,2025-06-05,C0243,47,Female,Water Bottle,Home & Kitchen,4,11.06,44.24,East,Net Banking
+ORD00323,2025-06-06,C0281,54,Female,Keyboard,Electronics,3,35.75,107.25,South,Cash
+ORD00528,2025-06-06,C0148,48,Male,Wireless Mouse,Electronics,4,17.17,68.68,East,UPI
+ORD00214,2025-06-06,C0270,54,Male,Mixer,Home & Kitchen,2,81.63,163.26,South,Cash
+ORD01186,2025-06-06,C0327,26,Female,Study Desk,Furniture,1,214.14,214.14,South,Net Banking
+ORD00863,2025-06-07,C0270,37,Female,Jacket,Clothing,2,92.38,184.76,South,UPI
+ORD00408,2025-06-07,C0343,32,Female,Sneakers,Clothing,3,68.05,204.15,North,Card
+ORD01060,2025-06-08,C0035,23,Female,Headphones,Electronics,1,44.04,44.04,South,Net Banking
+ORD01099,2025-06-08,C0092,29,Female,T-Shirt,Clothing,3,14.91,44.73,West,UPI
+ORD00026,2025-06-08,C0032,36,Male,Headphones,Electronics,5,49.33,246.65,North,Net Banking
+ORD00717,2025-06-08,C0181,33,Female,Sneakers,Clothing,1,70.06,70.06,West,Net Banking
+ORD00210,2025-06-08,C0316,32,Female,T-Shirt,Clothing,1,15.88,15.88,West,UPI
+ORD00963,2025-06-09,C0103,39,Male,Cookware Set,Home & Kitchen,1,59.16,59.16,West,UPI
+ORD01102,2025-06-09,C0025,32,Male,Sneakers,Clothing,1,64.8,64.8,East,Cash
+ORD00166,2025-06-09,C0119,54,Male,Wireless Mouse,Electronics,3,16.34,49.02,South,UPI
+ORD00716,2025-06-09,C0188,35,Male,Sneakers,Clothing,4,73.77,295.08,South,Cash
+ORD00102,2025-06-10,C0207,30,Male,Bedsheet,Home & Kitchen,2,31.33,62.66,South,UPI
+ORD00022,2025-06-10,C0004,33,Male,Sneakers,Clothing,1,73.56,73.56,South,Cash
+ORD00801,2025-06-10,C0343,24,Female,Wireless Mouse,Electronics,3,18.6,55.8,South,Card
+ORD00568,2025-06-10,C0004,23,Female,Keyboard,Electronics,2,30.45,60.9,South,UPI
+ORD00714,2025-06-10,C0295,33,Male,Keyboard,Electronics,3,33.38,100.14,North,UPI
+ORD01130,2025-06-10,C0279,41,Female,Keyboard,Electronics,1,33.68,33.68,West,UPI
+ORD00001,2025-06-10,C0071,20,Female,Bedsheet,Home & Kitchen,4,29.5,118.0,East,Net Banking
+ORD00677,2025-06-11,C0322,22,Female,Keyboard,Electronics,2,34.92,69.84,North,Cash
+ORD00497,2025-06-11,C0317,42,Male,Jeans,Clothing,3,45.55,136.65,North,Cash
+ORD00806,2025-06-12,C0129,42,Female,Water Bottle,Home & Kitchen,2,11.75,23.5,East,Net Banking
+ORD00014,2025-06-12,C0240,18,Male,Jeans,Clothing,2,40.59,81.18,West,UPI
+ORD00887,2025-06-12,C0017,35,Female,Desk Lamp,Furniture,1,38.92,38.92,East,UPI
+ORD00744,2025-06-13,C0118,46,Female,Bookshelf,Furniture,2,109.0,218.0,South,UPI
+ORD00517,2025-06-14,C0120,33,Male,Keyboard,Electronics,3,33.51,100.53,North,Cash
+ORD00262,2025-06-14,C0051,34,Female,Bedsheet,Home & Kitchen,1,26.54,26.54,East,Card
+ORD00958,2025-06-14,C0138,35,Female,Jeans,Clothing,2,41.3,82.6,South,Card
+ORD00016,2025-06-14,C0157,44,Male,Sneakers,Clothing,1,62.64,62.64,East,UPI
+ORD01095,2025-06-14,C0244,18,Male,Jacket,Clothing,4,76.95,307.8,South,Cash
+ORD00665,2025-06-15,C0037,43,Female,Cookware Set,Home & Kitchen,1,56.51,56.51,West,Card
+ORD00446,2025-06-15,C0097,34,Male,Study Desk,Furniture,1,197.92,197.92,East,Cash
+ORD00642,2025-06-16,C0003,29,Female,Keyboard,Electronics,2,32.04,64.08,West,Card
+ORD00639,2025-06-17,C0250,56,Female,Cookware Set,Home & Kitchen,2,59.06,118.12,East,Card
+ORD00849,2025-06-17,C0074,39,Male,Bookshelf,Furniture,1,119.36,119.36,North,UPI
+ORD00634,2025-06-17,C0100,38,Male,USB Hub,Electronics,2,24.18,48.36,North,Net Banking
+ORD01016,2025-06-17,C0342,32,Female,Study Desk,Furniture,4,203.07,812.28,West,UPI
+ORD00410,2025-06-17,C0323,28,Female,Sneakers,Clothing,1,64.93,64.93,North,Card
+ORD01153,2025-06-18,C0259,32,Female,Keyboard,Electronics,1,31.19,31.19,West,Net Banking
+ORD00435,2025-06-18,C0277,34,Female,Water Bottle,Home & Kitchen,2,13.23,26.46,South,UPI
+ORD00109,2025-06-18,C0212,32,Female,Headphones,Electronics,3,41.99,125.97,North,Net Banking
+ORD00554,2025-06-19,C0203,23,Male,Sneakers,Clothing,5,61.79,308.95,West,Net Banking
+ORD00140,2025-06-19,C0232,18,Female,T-Shirt,Clothing,2,15.26,30.52,North,Net Banking
+ORD00924,2025-06-19,C0002,32,Male,T-Shirt,Clothing,4,15.93,63.72,West,Card
+ORD00658,2025-06-20,C0204,48,Female,Jacket,Clothing,1,81.86,81.86,East,Card
+ORD00552,2025-06-20,C0058,55,Female,Jacket,Clothing,2,80.31,160.62,East,Net Banking
+ORD00141,2025-06-21,C0239,27,Female,Jeans,Clothing,1,46.31,46.31,West,Card
+ORD00213,2025-06-21,C0252,40,Female,Water Bottle,Home & Kitchen,4,12.06,48.24,East,Cash
+ORD00464,2025-06-22,C0145,41,Female,Cookware Set,Home & Kitchen,5,56.19,280.95,East,UPI
+ORD00669,2025-06-22,C0279,31,Male,T-Shirt,Clothing,1,15.9,15.9,South,Cash
+ORD00244,2025-06-22,C0210,35,Female,Jacket,Clothing,5,78.25,391.25,North,Card
+ORD00735,2025-06-22,C0125,46,Female,USB Hub,Electronics,1,21.93,21.93,East,Cash
+ORD00558,2025-06-23,C0194,31,Female,T-Shirt,Clothing,4,14.78,59.12,South,Cash
+ORD01140,2025-06-24,C0349,39,Male,Headphones,Electronics,1,49.93,49.93,West,Card
+ORD00471,2025-06-24,C0167,34,Female,Sneakers,Clothing,1,75.3,75.3,West,Net Banking
+ORD00749,2025-06-24,C0014,35,Male,Water Bottle,Home & Kitchen,1,11.48,11.48,East,Net Banking
+ORD00838,2025-06-24,C0008,41,Male,Wireless Mouse,Electronics,2,16.9,33.8,North,Card
+ORD00670,2025-06-24,C0168,51,Male,Office Chair,Furniture,2,155.25,310.5,West,Card
+ORD00466,2025-06-24,C0175,35,Female,Wireless Mouse,Electronics,1,17.1,17.1,South,Net Banking
+ORD00156,2025-06-25,C0213,39,Male,Water Bottle,Home & Kitchen,2,11.43,22.86,South,Card
+ORD01192,2025-06-26,C0314,46,Male,Cookware Set,Home & Kitchen,2,56.2,112.4,South,Net Banking
+ORD00504,2025-06-26,C0010,42,Female,Mixer,Home & Kitchen,1,67.77,67.77,East,Cash
+ORD00678,2025-06-26,C0167,51,Female,Office Chair,Furniture,4,147.88,591.52,South,UPI
+ORD00173,2025-06-27,C0091,18,Male,Jeans,Clothing,1,41.67,41.67,South,Cash
+ORD01179,2025-06-27,C0251,34,Male,Study Desk,Furniture,1,234.03,234.03,East,Card
+ORD01144,2025-06-27,C0117,21,Male,USB Hub,Electronics,2,25.45,50.9,North,Cash
+ORD00653,2025-06-28,C0232,29,Male,USB Hub,Electronics,1,25.18,25.18,East,Net Banking
+ORD01046,2025-06-28,C0045,38,Male,Sneakers,Clothing,1,74.69,74.69,East,Net Banking
+ORD01062,2025-06-28,C0094,42,Female,Jeans,Clothing,1,40.7,40.7,East,Net Banking
+ORD00107,2025-06-28,C0193,23,Male,Jeans,Clothing,1,41.79,41.79,East,Card
+ORD00797,2025-06-28,C0215,41,Male,Bookshelf,Furniture,2,119.27,238.54,East,UPI
+ORD00021,2025-06-29,C0190,37,Female,Jacket,Clothing,4,87.19,348.76,West,Card
+ORD00052,2025-06-29,C0296,18,Female,Bedsheet,Home & Kitchen,2,30.94,61.88,East,UPI
+ORD00905,2025-06-30,C0218,33,Male,Jacket,Clothing,3,90.95,272.85,South,Card
+ORD00130,2025-06-30,C0048,33,Female,Jacket,Clothing,1,81.22,81.22,South,Net Banking
+ORD00648,2025-06-30,C0247,34,Male,Bedsheet,Home & Kitchen,2,26.89,53.78,North,Cash
+ORD00479,2025-06-30,C0328,43,Female,Office Chair,Furniture,2,148.38,296.76,North,Cash
+ORD00956,2025-06-30,C0205,42,Male,Study Desk,Furniture,1,213.56,213.56,North,UPI
+ORD00223,2025-07-01,C0219,18,Male,Cookware Set,Home & Kitchen,2,59.99,119.98,South,Net Banking
+ORD00211,2025-07-01,C0328,18,Female,Keyboard,Electronics,2,32.38,64.76,North,Card
+ORD00333,2025-07-01,C0110,38,Male,Jeans,Clothing,2,41.28,82.56,East,Card
+ORD01199,2025-07-02,C0105,20,Female,T-Shirt,Clothing,2,14.47,28.94,East,Net Banking
+ORD00906,2025-07-02,C0036,51,Male,USB Hub,Electronics,1,26.58,26.58,East,Card
+ORD00853,2025-07-02,C0215,45,Female,Sneakers,Clothing,2,73.58,147.16,East,Card
+ORD00337,2025-07-02,C0201,38,Male,T-Shirt,Clothing,5,14.0,70.0,South,Card
+ORD00699,2025-07-02,C0310,18,Male,Bedsheet,Home & Kitchen,1,26.31,26.31,West,Cash
+ORD00260,2025-07-02,C0326,37,Female,Jacket,Clothing,2,93.85,187.7,East,Cash
+ORD00679,2025-07-03,C0291,26,Male,Cookware Set,Home & Kitchen,2,60.66,121.32,East,Card
+ORD00590,2025-07-03,C0061,33,Male,Wireless Mouse,Electronics,4,19.01,76.04,North,Cash
+ORD00388,2025-07-03,C0148,33,Male,Headphones,Electronics,5,40.62,203.1,West,Net Banking
+ORD00083,2025-07-04,C0043,21,Male,Cookware Set,Home & Kitchen,4,56.6,226.4,East,Card
+ORD00673,2025-07-04,C0066,37,Male,T-Shirt,Clothing,1,14.97,14.97,West,Cash
+ORD00148,2025-07-05,C0067,26,Male,Jacket,Clothing,4,84.34,337.36,East,Card
+ORD00116,2025-07-05,C0324,54,Female,USB Hub,Electronics,5,21.62,108.1,East,Cash
+ORD00454,2025-07-05,C0286,26,Female,Wireless Mouse,Electronics,4,17.22,68.88,North,UPI
+ORD00363,2025-07-06,C0182,34,Female,USB Hub,Electronics,2,23.91,47.82,North,Net Banking
+ORD00561,2025-07-06,C0025,18,Female,T-Shirt,Clothing,1,15.14,15.14,South,Cash
+ORD00575,2025-07-06,C0074,25,Male,Cookware Set,Home & Kitchen,2,57.25,114.5,East,Card
+ORD00979,2025-07-08,C0236,26,Male,Desk Lamp,Furniture,1,39.62,39.62,South,Cash
+ORD00907,2025-07-09,C0316,26,Female,Sneakers,Clothing,1,74.2,74.2,North,UPI
+ORD00789,2025-07-09,C0132,37,Male,Mixer,Home & Kitchen,1,81.35,81.35,North,Cash
+ORD00129,2025-07-10,C0045,23,Female,Headphones,Electronics,2,43.07,86.14,North,Net Banking
+ORD01162,2025-07-10,C0079,18,Male,T-Shirt,Clothing,2,16.42,32.84,South,Net Banking
+ORD00718,2025-07-11,C0129,18,Male,USB Hub,Electronics,2,22.65,45.3,East,Net Banking
+ORD00042,2025-07-11,C0038,40,Female,Study Desk,Furniture,1,227.51,227.51,East,UPI
+ORD00962,2025-07-11,C0066,39,Female,T-Shirt,Clothing,2,15.78,31.56,North,Net Banking
+ORD01191,2025-07-11,C0292,35,Female,Keyboard,Electronics,3,33.55,100.65,West,UPI
+ORD01094,2025-07-12,C0073,21,Male,T-Shirt,Clothing,1,16.68,16.68,South,Net Banking
+ORD01025,2025-07-12,C0024,40,Female,Jeans,Clothing,1,42.92,42.92,South,Net Banking
+ORD00984,2025-07-12,C0026,42,Female,Study Desk,Furniture,3,203.65,610.95,South,Cash
+ORD01014,2025-07-13,C0206,25,Female,T-Shirt,Clothing,3,16.46,49.38,West,UPI
+ORD00411,2025-07-13,C0069,43,Female,Desk Lamp,Furniture,1,35.55,35.55,South,Card
+ORD00290,2025-07-13,C0222,26,Male,Study Desk,Furniture,2,190.01,380.02,West,Card
+ORD00391,2025-07-13,C0347,39,Female,Wireless Mouse,Electronics,3,18.48,55.44,East,UPI
+ORD00740,2025-07-13,C0261,27,Male,Keyboard,Electronics,4,32.83,131.32,East,UPI
+ORD00468,2025-07-14,C0223,40,Male,Jeans,Clothing,1,38.77,38.77,North,Card
+ORD00044,2025-07-15,C0292,32,Female,USB Hub,Electronics,2,26.13,52.26,East,Cash
+ORD00047,2025-07-15,C0071,31,Male,Desk Lamp,Furniture,3,39.66,118.98,West,Cash
+ORD01051,2025-07-15,C0231,23,Female,Mixer,Home & Kitchen,3,76.55,229.65,West,Net Banking
+ORD00198,2025-07-15,C0232,26,Female,Wireless Mouse,Electronics,5,20.0,100.0,East,Card
+ORD00200,2025-07-15,C0248,30,Female,Keyboard,Electronics,4,32.79,131.16,West,UPI
+ORD01055,2025-07-16,C0262,26,Male,Mixer,Home & Kitchen,1,72.8,72.8,West,UPI
+ORD00345,2025-07-16,C0137,30,Female,Office Chair,Furniture,2,133.92,267.84,North,UPI
+ORD00351,2025-07-16,C0037,31,Female,Sneakers,Clothing,2,62.71,125.42,West,Net Banking
+ORD00546,2025-07-18,C0282,18,Male,Jeans,Clothing,1,40.83,40.83,East,Card
+ORD00203,2025-07-18,C0154,18,Male,Jeans,Clothing,4,46.78,187.12,South,Card
+ORD01119,2025-07-19,C0319,33,Female,Jeans,Clothing,3,43.17,129.51,West,Net Banking
+ORD00473,2025-07-19,C0170,22,Female,Bedsheet,Home & Kitchen,2,27.0,54.0,West,UPI
+ORD00441,2025-07-19,C0060,18,Male,Bookshelf,Furniture,4,131.1,524.4,South,Net Banking
+ORD00578,2025-07-19,C0111,40,Male,T-Shirt,Clothing,2,16.23,32.46,South,Net Banking
+ORD00992,2025-07-20,C0102,28,Female,Study Desk,Furniture,2,231.0,462.0,West,Cash
+ORD01053,2025-07-20,C0175,36,Female,Cookware Set,Home & Kitchen,1,49.92,49.92,North,UPI
+ORD00824,2025-07-20,C0135,47,Male,Jacket,Clothing,3,78.14,234.42,North,Card
+ORD00360,2025-07-20,C0140,42,Male,USB Hub,Electronics,1,22.46,22.46,West,Cash
+ORD00617,2025-07-21,C0133,44,Male,USB Hub,Electronics,1,25.51,25.51,West,UPI
+ORD00771,2025-07-21,C0056,24,Female,Wireless Mouse,Electronics,3,17.6,52.8,East,Net Banking
+ORD00598,2025-07-21,C0348,41,Male,Sneakers,Clothing,3,65.39,196.17,North,Net Banking
+ORD00731,2025-07-21,C0044,39,Female,Sneakers,Clothing,1,67.77,67.77,East,Net Banking
+ORD00088,2025-07-21,C0038,37,Male,Bookshelf,Furniture,2,133.6,267.2,West,Cash
+ORD00646,2025-07-21,C0215,18,Male,USB Hub,Electronics,3,23.27,69.81,East,Cash
+ORD00343,2025-07-22,C0243,37,Male,Headphones,Electronics,2,48.34,96.68,South,Net Banking
+ORD01081,2025-07-22,C0211,18,Male,Cookware Set,Home & Kitchen,2,51.26,102.52,South,Card
+ORD00344,2025-07-22,C0187,52,Male,Keyboard,Electronics,1,31.12,31.12,West,Net Banking
+ORD00012,2025-07-23,C0144,40,Female,T-Shirt,Clothing,3,15.69,47.07,South,UPI
+ORD00490,2025-07-23,C0262,29,Female,T-Shirt,Clothing,5,14.32,71.6,West,Card
+ORD00402,2025-07-23,C0090,42,Female,Headphones,Electronics,1,46.41,46.41,West,Card
+ORD00560,2025-07-24,C0035,31,Female,Headphones,Electronics,2,48.7,97.4,East,Cash
+ORD01139,2025-07-24,C0117,41,Male,Water Bottle,Home & Kitchen,4,11.05,44.2,North,Card
+ORD00845,2025-07-24,C0256,35,Male,Desk Lamp,Furniture,1,41.05,41.05,North,UPI
+ORD00769,2025-07-25,C0003,43,Female,Water Bottle,Home & Kitchen,2,13.38,26.76,East,Card
+ORD01106,2025-07-26,C0262,32,Female,Desk Lamp,Furniture,2,42.08,84.16,South,Cash
+ORD00172,2025-07-26,C0130,30,Male,T-Shirt,Clothing,2,16.23,32.46,East,UPI
+ORD01145,2025-07-26,C0247,32,Male,Office Chair,Furniture,1,130.53,130.53,North,Card
+ORD00311,2025-07-26,C0338,60,Female,Bookshelf,Furniture,2,129.75,259.5,North,Net Banking
+ORD00680,2025-07-27,C0016,36,Male,T-Shirt,Clothing,1,15.84,15.84,East,UPI
+ORD00225,2025-07-27,C0347,24,Female,Desk Lamp,Furniture,2,41.19,82.38,North,Net Banking
+ORD00009,2025-07-27,C0154,45,Male,Bookshelf,Furniture,1,111.02,111.02,West,Cash
+ORD00207,2025-07-27,C0232,40,Male,Wireless Mouse,Electronics,4,18.33,73.32,East,Net Banking
+ORD00855,2025-07-28,C0328,48,Male,Mixer,Home & Kitchen,2,77.08,154.16,South,Net Banking
+ORD01021,2025-07-28,C0022,21,Female,Office Chair,Furniture,3,160.22,480.66,East,UPI
+ORD00500,2025-07-28,C0339,24,Male,Study Desk,Furniture,1,218.79,218.79,East,Card
+ORD00864,2025-07-28,C0260,39,Male,Keyboard,Electronics,3,35.04,105.12,South,UPI
+ORD01039,2025-07-29,C0072,18,Female,Headphones,Electronics,1,44.15,44.15,West,UPI
+ORD00973,2025-07-29,C0227,18,Male,USB Hub,Electronics,2,21.68,43.36,North,Cash
+ORD00918,2025-07-29,C0220,41,Male,Water Bottle,Home & Kitchen,2,13.2,26.4,West,UPI
+ORD01056,2025-07-30,C0284,46,Male,Bedsheet,Home & Kitchen,2,26.5,53.0,East,UPI
+ORD00928,2025-07-30,C0274,35,Female,Sneakers,Clothing,3,63.42,190.26,North,UPI
+ORD01088,2025-07-30,C0245,22,Female,Bedsheet,Home & Kitchen,1,25.22,25.22,East,Cash
+ORD00902,2025-07-31,C0158,26,Female,Bedsheet,Home & Kitchen,2,26.74,53.48,South,Cash
+ORD00686,2025-07-31,C0303,38,Male,Desk Lamp,Furniture,2,39.89,79.78,East,Card
+ORD00188,2025-07-31,C0328,39,Male,Mixer,Home & Kitchen,1,68.14,68.14,North,UPI
+ORD00927,2025-07-31,C0070,41,Female,Desk Lamp,Furniture,4,40.66,162.64,South,UPI
+ORD00017,2025-07-31,C0007,29,Male,Study Desk,Furniture,1,228.58,228.58,East,Card
+ORD01104,2025-08-01,C0002,28,Female,Bedsheet,Home & Kitchen,2,29.17,58.34,South,Net Banking
+ORD00382,2025-08-01,C0275,53,Male,Jeans,Clothing,2,42.16,84.32,North,Card
+ORD00266,2025-08-01,C0039,32,Male,Keyboard,Electronics,5,35.77,178.85,East,Net Banking
+ORD01157,2025-08-01,C0118,35,Male,Water Bottle,Home & Kitchen,1,11.85,11.85,West,Cash
+ORD00350,2025-08-01,C0218,38,Male,Study Desk,Furniture,2,219.37,438.74,South,Net Banking
+ORD00626,2025-08-01,C0093,30,Male,T-Shirt,Clothing,1,16.01,16.01,North,Card
+ORD00031,2025-08-01,C0009,20,Male,Sneakers,Clothing,1,73.23,73.23,West,UPI
+ORD01188,2025-08-02,C0105,42,Male,Keyboard,Electronics,1,33.62,33.62,North,Card
+ORD00018,2025-08-02,C0266,37,Female,T-Shirt,Clothing,2,13.78,27.56,North,Card
+ORD00932,2025-08-03,C0096,18,Male,USB Hub,Electronics,2,25.52,51.04,North,Net Banking
+ORD00418,2025-08-03,C0181,40,Male,Jeans,Clothing,2,44.24,88.48,West,Cash
+ORD00478,2025-08-04,C0312,18,Female,Water Bottle,Home & Kitchen,3,11.84,35.52,West,UPI
+ORD00020,2025-08-04,C0147,38,Female,Bookshelf,Furniture,1,133.31,133.31,North,UPI
+ORD00786,2025-08-04,C0031,51,Female,Water Bottle,Home & Kitchen,1,12.22,12.22,South,UPI
+ORD00613,2025-08-04,C0288,40,Female,Office Chair,Furniture,2,152.45,304.9,North,Net Banking
+ORD00964,2025-08-04,C0231,33,Female,Headphones,Electronics,4,47.21,188.84,North,Net Banking
+ORD01165,2025-08-05,C0339,35,Male,T-Shirt,Clothing,2,13.75,27.5,North,Cash
+ORD00631,2025-08-05,C0200,24,Female,Headphones,Electronics,2,42.35,84.7,South,UPI
+ORD00689,2025-08-05,C0213,44,Male,Water Bottle,Home & Kitchen,1,12.6,12.6,East,Net Banking
+ORD00991,2025-08-06,C0310,22,Male,Mixer,Home & Kitchen,5,69.47,347.35,North,Card
+ORD00705,2025-08-06,C0195,27,Male,Wireless Mouse,Electronics,5,18.3,91.5,South,Net Banking
+ORD00990,2025-08-06,C0298,46,Male,Jeans,Clothing,2,44.95,89.9,West,Cash
+ORD00330,2025-08-07,C0290,36,Female,Desk Lamp,Furniture,4,42.52,170.08,North,UPI
+ORD00145,2025-08-07,C0184,37,Female,Jacket,Clothing,2,94.27,188.54,North,Cash
+ORD00949,2025-08-07,C0088,22,Female,Office Chair,Furniture,5,155.64,778.2,East,Net Banking
+ORD00437,2025-08-07,C0058,61,Male,Wireless Mouse,Electronics,2,17.17,34.34,North,Card
+ORD00961,2025-08-07,C0268,41,Female,Desk Lamp,Furniture,2,34.71,69.42,South,UPI
+ORD01059,2025-08-07,C0202,24,Male,Headphones,Electronics,4,48.74,194.96,East,UPI
+ORD00450,2025-08-07,C0139,22,Female,Wireless Mouse,Electronics,2,16.69,33.38,North,UPI
+ORD01118,2025-08-07,C0042,37,Male,Headphones,Electronics,1,43.24,43.24,South,UPI
+ORD00886,2025-08-07,C0233,42,Male,Bookshelf,Furniture,1,112.1,112.1,South,UPI
+ORD01156,2025-08-08,C0318,59,Male,Jeans,Clothing,1,40.2,40.2,West,UPI
+ORD00308,2025-08-08,C0264,39,Female,Mixer,Home & Kitchen,4,69.12,276.48,West,UPI
+ORD00277,2025-08-09,C0303,18,Female,Jacket,Clothing,1,77.3,77.3,North,Card
+ORD01161,2025-08-09,C0344,30,Female,Study Desk,Furniture,2,200.81,401.62,West,UPI
+ORD00036,2025-08-09,C0325,33,Female,Mixer,Home & Kitchen,2,73.67,147.34,West,Net Banking
+ORD01027,2025-08-10,C0017,33,Female,Mixer,Home & Kitchen,2,76.47,152.94,South,Cash
+ORD00426,2025-08-10,C0175,27,Female,Keyboard,Electronics,1,30.5,30.5,West,UPI
+ORD00524,2025-08-11,C0324,34,Male,Study Desk,Furniture,1,204.98,204.98,South,Card
+ORD00126,2025-08-11,C0004,31,Male,Desk Lamp,Furniture,2,37.62,75.24,East,Card
+ORD01034,2025-08-11,C0111,38,Female,Cookware Set,Home & Kitchen,2,50.09,100.18,West,Cash
+ORD00069,2025-08-12,C0054,18,Female,Study Desk,Furniture,2,208.03,416.06,West,Cash
+ORD00205,2025-08-12,C0302,55,Female,Mixer,Home & Kitchen,1,70.1,70.1,West,UPI
+ORD00572,2025-08-12,C0067,31,Male,Wireless Mouse,Electronics,1,16.88,16.88,South,Cash
+ORD00891,2025-08-13,C0065,28,Female,Cookware Set,Home & Kitchen,2,59.58,119.16,South,Card
+ORD00065,2025-08-13,C0161,45,Male,Wireless Mouse,Electronics,1,19.7,19.7,South,UPI
+ORD01152,2025-08-13,C0271,29,Female,Keyboard,Electronics,1,32.87,32.87,West,Net Banking
+ORD00728,2025-08-13,C0301,39,Female,USB Hub,Electronics,3,23.98,71.94,East,Cash
+ORD00802,2025-08-13,C0120,38,Male,T-Shirt,Clothing,1,15.51,15.51,North,UPI
+ORD00869,2025-08-13,C0255,28,Female,Wireless Mouse,Electronics,2,20.05,40.1,North,Cash
+ORD00967,2025-08-14,C0030,47,Male,Bookshelf,Furniture,1,125.3,125.3,East,Cash
+ORD00974,2025-08-14,C0095,30,Female,Jacket,Clothing,1,94.71,94.71,South,UPI
+ORD00413,2025-08-14,C0257,45,Female,Bedsheet,Home & Kitchen,2,31.28,62.56,South,UPI
+ORD00583,2025-08-14,C0168,32,Female,T-Shirt,Clothing,1,14.09,14.09,East,Net Banking
+ORD01127,2025-08-14,C0056,20,Female,Headphones,Electronics,3,45.54,136.62,North,UPI
+ORD00495,2025-08-15,C0278,26,Male,Water Bottle,Home & Kitchen,1,11.62,11.62,East,Card
+ORD00142,2025-08-16,C0290,36,Female,Bedsheet,Home & Kitchen,3,30.09,90.27,East,Card
+ORD01131,2025-08-16,C0271,20,Female,Headphones,Electronics,1,42.63,42.63,North,Cash
+ORD00805,2025-08-16,C0289,30,Female,Desk Lamp,Furniture,1,39.05,39.05,South,UPI
+ORD00709,2025-08-17,C0241,18,Male,Jacket,Clothing,1,82.43,82.43,South,Card
+ORD00996,2025-08-18,C0028,29,Female,Study Desk,Furniture,2,191.52,383.04,West,UPI
+ORD01036,2025-08-18,C0094,28,Male,Desk Lamp,Furniture,4,37.19,148.76,South,UPI
+ORD00144,2025-08-19,C0227,23,Female,USB Hub,Electronics,2,26.47,52.94,East,Card
+ORD00292,2025-08-19,C0258,27,Female,Bedsheet,Home & Kitchen,4,31.24,124.96,West,Cash
+ORD00538,2025-08-19,C0141,21,Male,Jeans,Clothing,4,46.68,186.72,South,Net Banking
+ORD01093,2025-08-19,C0089,38,Female,Desk Lamp,Furniture,2,42.49,84.98,East,Card
+ORD00434,2025-08-20,C0236,38,Male,Keyboard,Electronics,2,35.31,70.62,South,Cash
+ORD00798,2025-08-20,C0064,51,Male,T-Shirt,Clothing,4,14.87,59.48,West,Cash
+ORD01111,2025-08-20,C0311,34,Male,Study Desk,Furniture,3,200.24,600.72,North,Card
+ORD00010,2025-08-20,C0279,31,Female,Bedsheet,Home & Kitchen,2,28.64,57.28,South,Card
+ORD00758,2025-08-21,C0190,38,Female,Desk Lamp,Furniture,1,37.51,37.51,North,Card
+ORD00269,2025-08-21,C0283,28,Female,Jacket,Clothing,2,90.51,181.02,East,UPI
+ORD00676,2025-08-21,C0160,29,Male,Headphones,Electronics,1,42.73,42.73,East,UPI
+ORD00531,2025-08-21,C0053,49,Female,T-Shirt,Clothing,2,16.31,32.62,West,Net Banking
+ORD00077,2025-08-22,C0265,42,Male,Study Desk,Furniture,1,198.66,198.66,East,UPI
+ORD00594,2025-08-22,C0347,33,Female,Office Chair,Furniture,1,131.12,131.12,East,Card
+ORD00254,2025-08-22,C0146,45,Female,Cookware Set,Home & Kitchen,2,58.12,116.24,North,Card
+ORD01098,2025-08-23,C0069,18,Female,Sneakers,Clothing,2,68.82,137.64,East,Card
+ORD01013,2025-08-23,C0154,37,Female,USB Hub,Electronics,2,23.38,46.76,East,Cash
+ORD00387,2025-08-23,C0106,36,Female,Keyboard,Electronics,5,30.54,152.7,North,Net Banking
+ORD00774,2025-08-24,C0227,48,Male,Water Bottle,Home & Kitchen,5,12.96,64.8,North,Card
+ORD01149,2025-08-24,C0221,46,Male,Water Bottle,Home & Kitchen,1,12.24,12.24,South,UPI
+ORD00898,2025-08-24,C0286,27,Female,Mixer,Home & Kitchen,1,83.42,83.42,South,Cash
+ORD00276,2025-08-24,C0183,40,Male,Bookshelf,Furniture,2,128.5,257.0,North,UPI
+ORD00937,2025-08-24,C0080,44,Male,Sneakers,Clothing,2,67.68,135.36,West,Net Banking
+ORD00071,2025-08-25,C0087,46,Male,Jacket,Clothing,2,82.41,164.82,North,Card
+ORD00661,2025-08-25,C0024,38,Male,Keyboard,Electronics,1,31.2,31.2,West,UPI
+ORD00461,2025-08-25,C0084,32,Female,Headphones,Electronics,2,44.85,89.7,South,UPI
+ORD01129,2025-08-26,C0330,51,Male,Bookshelf,Furniture,2,129.48,258.96,North,UPI
+ORD01159,2025-08-26,C0067,34,Male,Study Desk,Furniture,4,225.97,903.88,North,Card
+ORD00405,2025-08-26,C0214,29,Female,Sneakers,Clothing,1,66.76,66.76,South,Card
+ORD00635,2025-08-27,C0083,35,Female,Bedsheet,Home & Kitchen,2,28.45,56.9,East,Cash
+ORD00832,2025-08-27,C0319,31,Male,Desk Lamp,Furniture,2,35.01,70.02,West,Card
+ORD00596,2025-08-27,C0271,25,Female,Mixer,Home & Kitchen,4,79.47,317.88,South,Card
+ORD00425,2025-08-27,C0215,18,Male,Water Bottle,Home & Kitchen,3,12.69,38.07,West,Card
+ORD00847,2025-08-28,C0220,31,Male,Bookshelf,Furniture,3,126.29,378.87,South,Net Banking
+ORD00319,2025-08-28,C0312,35,Male,Bookshelf,Furniture,1,133.08,133.08,South,UPI
+ORD00185,2025-08-29,C0340,34,Female,Jeans,Clothing,2,40.76,81.52,East,UPI
+ORD00585,2025-08-29,C0110,37,Male,Bookshelf,Furniture,2,116.07,232.14,West,Cash
+ORD00775,2025-08-29,C0094,24,Female,Study Desk,Furniture,2,222.8,445.6,South,UPI
+ORD00827,2025-08-29,C0280,33,Male,Bedsheet,Home & Kitchen,2,27.75,55.5,East,Cash
+ORD00739,2025-08-29,C0086,43,Male,Jeans,Clothing,2,37.83,75.66,North,Net Banking
+ORD00274,2025-08-29,C0336,18,Male,USB Hub,Electronics,3,24.76,74.28,East,Card
+ORD01057,2025-08-29,C0041,55,Male,Jacket,Clothing,3,80.35,241.05,North,UPI
+ORD00487,2025-08-29,C0189,40,Female,USB Hub,Electronics,1,24.3,24.3,East,UPI
+ORD00246,2025-08-29,C0160,23,Female,Jeans,Clothing,3,38.03,114.09,South,Cash
+ORD00882,2025-08-30,C0008,34,Male,Bedsheet,Home & Kitchen,1,29.68,29.68,East,Cash
+ORD00559,2025-08-30,C0303,58,Male,Jeans,Clothing,2,39.81,79.62,South,Net Banking
+ORD00338,2025-08-31,C0290,59,Female,Water Bottle,Home & Kitchen,3,11.5,34.5,South,Cash
+ORD00419,2025-09-01,C0250,18,Female,Mixer,Home & Kitchen,2,72.81,145.62,East,UPI
+ORD01085,2025-09-01,C0307,27,Male,T-Shirt,Clothing,2,14.83,29.66,East,Cash
+ORD00763,2025-09-01,C0146,31,Male,T-Shirt,Clothing,1,16.51,16.51,East,Cash
+ORD00647,2025-09-01,C0036,44,Female,Wireless Mouse,Electronics,4,16.76,67.04,North,UPI
+ORD01196,2025-09-02,C0026,28,Male,T-Shirt,Clothing,2,14.98,29.96,North,Cash
+ORD00023,2025-09-03,C0256,36,Male,Keyboard,Electronics,1,33.44,33.44,South,UPI
+ORD00094,2025-09-03,C0184,63,Female,Bedsheet,Home & Kitchen,1,30.45,30.45,West,Card
+ORD00416,2025-09-03,C0288,50,Female,T-Shirt,Clothing,2,14.01,28.02,West,UPI
+ORD00788,2025-09-03,C0326,47,Female,Desk Lamp,Furniture,1,41.85,41.85,East,Card
+ORD01164,2025-09-03,C0315,33,Female,Desk Lamp,Furniture,3,42.36,127.08,West,Net Banking
+ORD00298,2025-09-04,C0141,56,Female,Keyboard,Electronics,1,31.3,31.3,South,Card
+ORD00551,2025-09-04,C0195,40,Female,USB Hub,Electronics,1,26.61,26.61,North,Card
+ORD00394,2025-09-04,C0263,44,Male,Jacket,Clothing,2,88.71,177.42,East,Card
+ORD00829,2025-09-05,C0212,44,Male,Keyboard,Electronics,3,32.49,97.47,South,UPI
+ORD01134,2025-09-05,C0147,19,Female,Mixer,Home & Kitchen,2,71.73,143.46,East,UPI
+ORD00501,2025-09-06,C0211,18,Male,Bedsheet,Home & Kitchen,1,31.11,31.11,North,Net Banking
+ORD00040,2025-09-06,C0345,35,Male,Jacket,Clothing,2,82.45,164.9,West,Net Banking
+ORD00781,2025-09-07,C0034,45,Female,USB Hub,Electronics,1,22.71,22.71,East,Net Banking
+ORD00005,2025-09-07,C0144,26,Female,Keyboard,Electronics,3,35.61,106.83,North,Card
+ORD00545,2025-09-08,C0147,30,Male,Wireless Mouse,Electronics,3,19.24,57.72,East,UPI
+ORD00057,2025-09-08,C0253,21,Male,T-Shirt,Clothing,1,15.0,15.0,West,Card
+ORD00831,2025-09-08,C0182,50,Male,Headphones,Electronics,1,45.7,45.7,West,Card
+ORD00398,2025-09-08,C0159,55,Female,T-Shirt,Clothing,2,16.59,33.18,East,UPI
+ORD00779,2025-09-08,C0264,38,Male,Keyboard,Electronics,1,29.55,29.55,South,Net Banking
+ORD00153,2025-09-08,C0246,45,Male,Desk Lamp,Furniture,1,37.54,37.54,South,Card
+ORD00919,2025-09-09,C0128,25,Male,Wireless Mouse,Electronics,2,18.91,37.82,North,Card
+ORD00727,2025-09-09,C0341,27,Male,T-Shirt,Clothing,2,16.23,32.46,West,Card
+ORD00936,2025-09-09,C0218,33,Male,Study Desk,Furniture,2,212.18,424.36,South,Cash
+ORD00826,2025-09-10,C0315,35,Male,Water Bottle,Home & Kitchen,1,11.1,11.1,East,Cash
+ORD00452,2025-09-10,C0190,22,Female,T-Shirt,Clothing,1,14.12,14.12,South,Net Banking
+ORD00706,2025-09-10,C0217,23,Female,Jacket,Clothing,1,90.37,90.37,East,UPI
+ORD00362,2025-09-10,C0319,37,Male,Jacket,Clothing,1,94.42,94.42,North,Card
+ORD00899,2025-09-10,C0013,31,Male,Wireless Mouse,Electronics,3,17.58,52.74,South,Net Banking
+ORD01135,2025-09-10,C0051,33,Male,Headphones,Electronics,3,42.09,126.27,East,Net Banking
+ORD00347,2025-09-10,C0021,43,Male,Wireless Mouse,Electronics,2,19.2,38.4,West,Cash
+ORD00365,2025-09-10,C0090,40,Female,Bookshelf,Furniture,1,114.93,114.93,West,Cash
+ORD00516,2025-09-11,C0295,20,Female,Jacket,Clothing,2,79.49,158.98,East,Cash
+ORD00695,2025-09-11,C0103,24,Male,Keyboard,Electronics,2,32.46,64.92,East,Cash
+ORD00368,2025-09-12,C0049,32,Male,Jeans,Clothing,4,38.93,155.72,South,Net Banking
+ORD00880,2025-09-12,C0197,27,Female,Office Chair,Furniture,5,144.05,720.25,West,Card
+ORD01071,2025-09-12,C0017,30,Male,Keyboard,Electronics,3,32.41,97.23,West,Card
+ORD00348,2025-09-12,C0067,47,Male,Study Desk,Furniture,5,216.14,1080.7,East,Net Banking
+ORD00808,2025-09-12,C0124,22,Male,USB Hub,Electronics,1,26.31,26.31,West,Cash
+ORD00456,2025-09-13,C0090,41,Male,Jeans,Clothing,2,41.39,82.78,East,UPI
+ORD01187,2025-09-13,C0270,26,Female,USB Hub,Electronics,2,25.83,51.66,North,Cash
+ORD00097,2025-09-13,C0174,55,Male,Mixer,Home & Kitchen,2,73.97,147.94,South,UPI
+ORD00086,2025-09-14,C0281,48,Male,Wireless Mouse,Electronics,2,20.09,40.18,West,Net Banking
+ORD00908,2025-09-14,C0110,45,Male,T-Shirt,Clothing,4,13.67,54.68,West,Card
+ORD01148,2025-09-14,C0012,31,Male,Mixer,Home & Kitchen,4,77.21,308.84,West,Cash
+ORD00688,2025-09-14,C0294,41,Female,Jeans,Clothing,2,41.52,83.04,West,Net Banking
+ORD00539,2025-09-15,C0037,20,Male,Jeans,Clothing,1,44.8,44.8,South,Net Banking
+ORD00881,2025-09-15,C0348,31,Female,Bedsheet,Home & Kitchen,2,27.49,54.98,West,Cash
+ORD00595,2025-09-15,C0250,29,Male,Water Bottle,Home & Kitchen,5,11.58,57.9,South,Cash
+ORD00800,2025-09-16,C0275,29,Female,Desk Lamp,Furniture,1,40.14,40.14,South,Cash
+ORD00977,2025-09-16,C0009,44,Female,Bookshelf,Furniture,2,111.68,223.36,North,Card
+ORD01037,2025-09-17,C0125,48,Male,USB Hub,Electronics,3,23.67,71.01,South,Cash
+ORD00804,2025-09-17,C0059,39,Female,Wireless Mouse,Electronics,1,18.43,18.43,East,Net Banking
+ORD00453,2025-09-17,C0120,43,Female,T-Shirt,Clothing,5,15.74,78.7,East,Card
+ORD00301,2025-09-17,C0172,38,Female,T-Shirt,Clothing,3,16.78,50.34,North,Cash
+ORD00564,2025-09-18,C0071,39,Male,Mixer,Home & Kitchen,1,77.29,77.29,East,UPI
+ORD01061,2025-09-18,C0259,29,Male,Mixer,Home & Kitchen,1,68.3,68.3,South,Card
+ORD01018,2025-09-18,C0278,61,Male,Desk Lamp,Furniture,3,34.99,104.97,North,Card
+ORD00056,2025-09-19,C0095,32,Male,Water Bottle,Home & Kitchen,5,11.11,55.55,North,UPI
+ORD00703,2025-09-19,C0303,30,Male,Jeans,Clothing,1,44.8,44.8,South,Card
+ORD01147,2025-09-19,C0173,36,Male,Keyboard,Electronics,5,32.67,163.35,South,Net Banking
+ORD00470,2025-09-20,C0084,50,Female,Bookshelf,Furniture,2,120.98,241.96,South,Net Banking
+ORD01000,2025-09-20,C0179,31,Female,Headphones,Electronics,1,50.08,50.08,East,UPI
+ORD00897,2025-09-20,C0332,34,Male,Bedsheet,Home & Kitchen,4,30.79,123.16,North,Net Banking
+ORD01142,2025-09-20,C0078,45,Female,Bedsheet,Home & Kitchen,3,27.43,82.29,East,Net Banking
+ORD00186,2025-09-21,C0274,34,Male,Keyboard,Electronics,2,30.31,60.62,East,Card
+ORD00087,2025-09-21,C0162,42,Male,Bedsheet,Home & Kitchen,5,30.02,150.1,East,Cash
+ORD00955,2025-09-21,C0105,19,Male,Headphones,Electronics,2,42.82,85.64,North,UPI
+ORD01194,2025-09-21,C0136,55,Female,T-Shirt,Clothing,3,14.85,44.55,North,Cash
+ORD00393,2025-09-22,C0199,30,Male,Wireless Mouse,Electronics,3,16.52,49.56,West,Net Banking
+ORD00049,2025-09-22,C0254,22,Female,Keyboard,Electronics,1,35.39,35.39,North,Net Banking
+ORD00650,2025-09-22,C0227,28,Male,Bedsheet,Home & Kitchen,1,29.54,29.54,North,Card
+ORD00240,2025-09-23,C0066,18,Male,Water Bottle,Home & Kitchen,2,13.11,26.22,North,Net Banking
+ORD00455,2025-09-23,C0202,27,Female,USB Hub,Electronics,4,22.36,89.44,East,UPI
+ORD01019,2025-09-23,C0029,18,Male,Cookware Set,Home & Kitchen,2,56.26,112.52,West,Cash
+ORD00828,2025-09-23,C0129,35,Female,Jeans,Clothing,3,45.47,136.41,West,Cash
+ORD01107,2025-09-23,C0330,42,Male,USB Hub,Electronics,2,26.76,53.52,North,UPI
+ORD00655,2025-09-24,C0047,25,Male,Sneakers,Clothing,1,64.36,64.36,North,UPI
+ORD00692,2025-09-24,C0303,44,Female,Headphones,Electronics,3,41.74,125.22,East,Card
+ORD00401,2025-09-24,C0008,43,Female,Bookshelf,Furniture,1,112.38,112.38,South,UPI
+ORD00055,2025-09-24,C0127,44,Male,Office Chair,Furniture,2,160.36,320.72,North,Card
+ORD01063,2025-09-24,C0125,26,Male,Jacket,Clothing,3,78.62,235.86,North,Cash
+ORD00378,2025-09-24,C0060,58,Male,Cookware Set,Home & Kitchen,3,57.54,172.62,North,Card
+ORD00929,2025-09-25,C0120,43,Female,Jacket,Clothing,2,80.44,160.88,North,Card
+ORD00263,2025-09-25,C0342,28,Female,Bedsheet,Home & Kitchen,1,28.71,28.71,West,UPI
+ORD00282,2025-09-25,C0132,30,Female,Water Bottle,Home & Kitchen,2,11.26,22.52,East,Net Banking
+ORD00922,2025-09-26,C0280,48,Female,USB Hub,Electronics,5,26.17,130.85,West,Net Banking
+ORD00404,2025-09-26,C0192,45,Female,Bedsheet,Home & Kitchen,1,27.98,27.98,West,Cash
+ORD00064,2025-09-26,C0035,53,Male,USB Hub,Electronics,1,23.03,23.03,East,Cash
+ORD00048,2025-09-26,C0177,35,Male,Office Chair,Furniture,1,152.66,152.66,West,Cash
+ORD00668,2025-09-27,C0009,39,Female,Cookware Set,Home & Kitchen,5,53.71,268.55,South,Net Banking
+ORD01054,2025-09-27,C0160,25,Female,Wireless Mouse,Electronics,4,19.76,79.04,East,Net Banking
+ORD00998,2025-09-28,C0181,32,Male,Bedsheet,Home & Kitchen,3,30.75,92.25,North,Net Banking
+ORD00250,2025-09-29,C0044,37,Female,Jeans,Clothing,2,42.2,84.4,South,UPI
+ORD01020,2025-09-29,C0158,30,Female,Water Bottle,Home & Kitchen,4,13.32,53.28,West,Cash
+ORD00379,2025-09-29,C0074,18,Female,Cookware Set,Home & Kitchen,2,60.72,121.44,East,UPI
+ORD01121,2025-09-30,C0318,30,Female,T-Shirt,Clothing,2,13.56,27.12,East,Cash
+ORD01180,2025-09-30,C0183,21,Female,Study Desk,Furniture,4,203.85,815.4,South,Card
+ORD00511,2025-09-30,C0220,32,Male,Keyboard,Electronics,1,34.19,34.19,East,Cash
+ORD00366,2025-09-30,C0114,28,Female,T-Shirt,Clothing,2,15.49,30.98,East,UPI
+ORD00903,2025-09-30,C0197,30,Female,Sneakers,Clothing,2,67.59,135.18,East,Cash
+ORD00498,2025-09-30,C0103,34,Male,Jeans,Clothing,1,42.4,42.4,West,Net Banking
+ORD00248,2025-10-01,C0079,36,Male,Headphones,Electronics,1,49.08,49.08,South,UPI
+ORD01155,2025-10-01,C0175,33,Female,Headphones,Electronics,3,47.42,142.26,West,Net Banking
+ORD00324,2025-10-02,C0292,36,Male,Keyboard,Electronics,2,33.89,67.78,West,Cash
+ORD00910,2025-10-02,C0182,34,Female,Jeans,Clothing,1,45.91,45.91,West,Net Banking
+ORD00530,2025-10-03,C0134,42,Male,Bedsheet,Home & Kitchen,4,30.33,121.32,West,Net Banking
+ORD00502,2025-10-03,C0025,36,Male,Mixer,Home & Kitchen,2,70.34,140.68,East,Cash
+ORD00265,2025-10-03,C0283,38,Female,T-Shirt,Clothing,3,16.8,50.4,South,Card
+ORD00180,2025-10-03,C0051,25,Male,Mixer,Home & Kitchen,3,76.18,228.54,North,Card
+ORD01010,2025-10-04,C0041,42,Female,Jacket,Clothing,3,81.58,244.74,South,Card
+ORD00609,2025-10-04,C0045,23,Male,Water Bottle,Home & Kitchen,5,12.06,60.3,North,UPI
+ORD01197,2025-10-04,C0151,39,Male,Jacket,Clothing,5,91.38,456.9,East,Cash
+ORD00120,2025-10-04,C0324,32,Male,Jeans,Clothing,5,41.67,208.35,North,Net Banking
+ORD00914,2025-10-04,C0183,37,Male,Headphones,Electronics,2,49.87,99.74,North,Card
+ORD00329,2025-10-04,C0306,21,Female,Cookware Set,Home & Kitchen,2,55.38,110.76,West,Cash
+ORD00643,2025-10-04,C0273,34,Male,Headphones,Electronics,1,46.33,46.33,West,UPI
+ORD00457,2025-10-05,C0260,42,Male,Bedsheet,Home & Kitchen,4,30.85,123.4,West,Card
+ORD00327,2025-10-06,C0068,26,Male,Bedsheet,Home & Kitchen,1,27.0,27.0,East,Cash
+ORD01068,2025-10-06,C0236,52,Male,Cookware Set,Home & Kitchen,1,60.38,60.38,East,Cash
+ORD01109,2025-10-06,C0321,34,Female,T-Shirt,Clothing,1,15.17,15.17,West,Net Banking
+ORD00341,2025-10-06,C0118,44,Male,Headphones,Electronics,5,40.94,204.7,West,Cash
+ORD00620,2025-10-07,C0156,28,Male,Mixer,Home & Kitchen,4,76.07,304.28,West,UPI
+ORD00730,2025-10-07,C0244,32,Male,Sneakers,Clothing,1,68.77,68.77,North,Card
+ORD01177,2025-10-07,C0004,49,Male,Keyboard,Electronics,1,34.15,34.15,North,UPI
+ORD00654,2025-10-08,C0026,35,Male,Jacket,Clothing,2,93.57,187.14,West,UPI
+ORD00370,2025-10-08,C0303,25,Female,Study Desk,Furniture,4,219.15,876.6,East,Net Banking
+ORD01073,2025-10-09,C0245,49,Female,Bedsheet,Home & Kitchen,2,26.26,52.52,North,Card
+ORD00134,2025-10-09,C0143,32,Female,Water Bottle,Home & Kitchen,1,13.29,13.29,East,UPI
+ORD00772,2025-10-10,C0246,54,Male,Wireless Mouse,Electronics,1,16.95,16.95,South,UPI
+ORD00969,2025-10-10,C0334,31,Female,Jacket,Clothing,1,86.89,86.89,South,Cash
+ORD00092,2025-10-10,C0138,37,Male,Jacket,Clothing,4,90.33,361.32,West,UPI
+ORD00851,2025-10-10,C0213,37,Male,Wireless Mouse,Electronics,1,18.66,18.66,South,UPI
+ORD00645,2025-10-10,C0011,19,Male,Study Desk,Furniture,4,222.88,891.52,West,Cash
+ORD01141,2025-10-11,C0077,28,Male,USB Hub,Electronics,3,24.48,73.44,North,Cash
+ORD00844,2025-10-11,C0187,34,Female,Mixer,Home & Kitchen,4,72.33,289.32,North,Cash
+ORD00542,2025-10-12,C0047,26,Female,Jeans,Clothing,2,40.33,80.66,North,Card
+ORD00249,2025-10-12,C0143,22,Female,Jeans,Clothing,1,39.93,39.93,South,Cash
+ORD00220,2025-10-13,C0073,28,Female,T-Shirt,Clothing,3,16.19,48.57,South,UPI
+ORD00291,2025-10-13,C0343,35,Male,Wireless Mouse,Electronics,4,16.29,65.16,West,Card
+ORD00436,2025-10-13,C0162,37,Male,T-Shirt,Clothing,2,15.14,30.28,West,UPI
+ORD00857,2025-10-13,C0340,36,Male,Cookware Set,Home & Kitchen,4,58.7,234.8,North,Cash
+ORD00238,2025-10-13,C0215,18,Male,Jeans,Clothing,1,46.28,46.28,North,UPI
+ORD00050,2025-10-13,C0032,21,Female,Jeans,Clothing,3,46.54,139.62,North,UPI
+ORD00995,2025-10-14,C0016,30,Male,USB Hub,Electronics,3,26.72,80.16,South,Net Banking
+ORD01172,2025-10-14,C0072,36,Female,Study Desk,Furniture,1,231.54,231.54,West,Cash
+ORD00839,2025-10-14,C0134,33,Female,Headphones,Electronics,5,45.38,226.9,South,UPI
+ORD00819,2025-10-15,C0178,27,Female,Sneakers,Clothing,4,71.37,285.48,West,Net Banking
+ORD01028,2025-10-15,C0190,25,Male,Sneakers,Clothing,2,70.2,140.4,West,Cash
+ORD00488,2025-10-15,C0100,18,Male,T-Shirt,Clothing,1,16.31,16.31,South,Cash
+ORD00242,2025-10-15,C0272,30,Male,Study Desk,Furniture,4,200.4,801.6,South,Cash
+ORD00427,2025-10-16,C0320,38,Male,Jacket,Clothing,3,82.29,246.87,North,Card
+ORD01067,2025-10-16,C0165,38,Female,Office Chair,Furniture,1,131.12,131.12,North,Net Banking
+ORD00224,2025-10-16,C0249,18,Female,Bedsheet,Home & Kitchen,2,25.7,51.4,South,Card
+ORD00494,2025-10-17,C0123,39,Female,Wireless Mouse,Electronics,2,19.33,38.66,East,Net Banking
+ORD00960,2025-10-18,C0050,21,Female,Water Bottle,Home & Kitchen,1,13.38,13.38,North,Net Banking
+ORD00243,2025-10-18,C0285,61,Male,Headphones,Electronics,5,47.65,238.25,South,Card
+ORD00255,2025-10-18,C0265,40,Female,Headphones,Electronics,1,42.02,42.02,East,Card
+ORD00073,2025-10-19,C0135,41,Female,Jeans,Clothing,1,45.54,45.54,North,UPI
+ORD00158,2025-10-19,C0245,22,Male,Desk Lamp,Furniture,3,35.36,106.08,North,Card
+ORD00615,2025-10-19,C0099,50,Female,Sneakers,Clothing,1,73.46,73.46,South,Net Banking
+ORD00842,2025-10-19,C0196,48,Male,USB Hub,Electronics,2,26.25,52.5,East,Card
+ORD00579,2025-10-20,C0264,23,Female,Desk Lamp,Furniture,5,40.08,200.4,North,UPI
+ORD00512,2025-10-20,C0262,39,Male,Mixer,Home & Kitchen,2,75.49,150.98,South,Net Banking
+ORD00823,2025-10-20,C0344,47,Male,Sneakers,Clothing,4,64.83,259.32,South,UPI
+ORD00868,2025-10-20,C0298,44,Female,Keyboard,Electronics,2,30.5,61.0,East,UPI
+ORD00940,2025-10-21,C0274,32,Female,Desk Lamp,Furniture,5,37.12,185.6,South,UPI
+ORD01112,2025-10-21,C0038,44,Female,Keyboard,Electronics,2,32.2,64.4,East,Net Banking
+ORD00096,2025-10-22,C0272,33,Female,Jeans,Clothing,5,40.54,202.7,North,Cash
+ORD00597,2025-10-22,C0059,21,Female,Mixer,Home & Kitchen,1,69.71,69.71,North,UPI
+ORD00513,2025-10-22,C0167,38,Male,Office Chair,Furniture,1,131.92,131.92,North,Card
+ORD00619,2025-10-24,C0239,25,Male,Jacket,Clothing,1,78.83,78.83,East,Cash
+ORD00999,2025-10-24,C0201,29,Male,Study Desk,Furniture,1,189.06,189.06,West,Net Banking
+ORD00251,2025-10-24,C0045,23,Female,Mixer,Home & Kitchen,1,77.05,77.05,North,Net Banking
+ORD00460,2025-10-24,C0066,37,Female,Keyboard,Electronics,3,33.7,101.1,West,Cash
+ORD00721,2025-10-26,C0247,18,Male,Keyboard,Electronics,1,32.67,32.67,East,UPI
+ORD00373,2025-10-27,C0031,18,Female,Mixer,Home & Kitchen,2,80.25,160.5,South,UPI
+ORD00965,2025-10-27,C0031,42,Male,Jeans,Clothing,2,41.02,82.04,West,Net Banking
+ORD00278,2025-10-28,C0214,33,Male,Wireless Mouse,Electronics,4,17.0,68.0,South,Net Banking
+ORD00519,2025-10-28,C0177,32,Male,Keyboard,Electronics,1,34.46,34.46,East,UPI
+ORD00374,2025-10-28,C0319,53,Male,Bedsheet,Home & Kitchen,4,30.61,122.44,East,Net Banking
+ORD00813,2025-10-28,C0336,37,Male,Headphones,Electronics,1,41.13,41.13,North,Card
+ORD00091,2025-10-28,C0334,23,Female,Cookware Set,Home & Kitchen,1,54.01,54.01,West,Cash
+ORD00636,2025-10-28,C0126,56,Female,Keyboard,Electronics,2,31.72,63.44,East,UPI
+ORD00777,2025-10-29,C0233,35,Female,Wireless Mouse,Electronics,2,18.33,36.66,North,Cash
+ORD00449,2025-10-29,C0024,48,Male,Headphones,Electronics,2,47.78,95.56,South,UPI
+ORD00075,2025-10-29,C0249,27,Female,Headphones,Electronics,4,44.19,176.76,East,UPI
+ORD00202,2025-10-30,C0127,34,Male,Jacket,Clothing,5,92.25,461.25,West,Net Banking
+ORD00605,2025-10-30,C0185,33,Male,Mixer,Home & Kitchen,2,75.9,151.8,South,Net Banking
+ORD00720,2025-10-31,C0283,42,Female,USB Hub,Electronics,1,26.78,26.78,South,Cash
+ORD01100,2025-10-31,C0149,52,Female,T-Shirt,Clothing,3,14.94,44.82,South,UPI
+ORD00734,2025-11-01,C0205,33,Male,Desk Lamp,Furniture,4,38.24,152.96,North,Cash
+ORD00312,2025-11-02,C0196,38,Female,Bedsheet,Home & Kitchen,1,28.44,28.44,South,Cash
+ORD01011,2025-11-02,C0013,20,Female,Jacket,Clothing,3,89.14,267.42,South,Card
+ORD01146,2025-11-02,C0209,41,Male,Wireless Mouse,Electronics,1,17.83,17.83,South,Net Banking
+ORD00059,2025-11-02,C0009,36,Male,Study Desk,Furniture,1,235.16,235.16,East,UPI
+ORD00380,2025-11-03,C0198,25,Female,Headphones,Electronics,2,44.4,88.8,East,Net Banking
+ORD00814,2025-11-03,C0191,39,Male,Cookware Set,Home & Kitchen,1,56.95,56.95,South,Net Banking
+ORD01137,2025-11-03,C0138,31,Female,Mixer,Home & Kitchen,5,82.4,412.0,North,Net Banking
+ORD00883,2025-11-03,C0188,44,Female,T-Shirt,Clothing,1,14.14,14.14,North,Card
+ORD00325,2025-11-04,C0035,41,Male,Jacket,Clothing,4,77.18,308.72,North,Net Banking
+ORD00286,2025-11-04,C0088,28,Male,Jeans,Clothing,2,46.61,93.22,South,Net Banking
+ORD00968,2025-11-05,C0027,27,Male,T-Shirt,Clothing,2,14.58,29.16,North,Cash
+ORD01086,2025-11-05,C0160,36,Female,Sneakers,Clothing,1,72.3,72.3,West,Card
+ORD01032,2025-11-05,C0163,39,Male,Jeans,Clothing,2,40.48,80.96,North,Card
+ORD00135,2025-11-05,C0022,28,Female,Wireless Mouse,Electronics,1,17.84,17.84,West,Cash
+ORD01110,2025-11-06,C0127,34,Male,Sneakers,Clothing,2,64.78,129.56,West,UPI
+ORD00272,2025-11-06,C0081,23,Female,Wireless Mouse,Electronics,1,18.6,18.6,South,UPI
+ORD00571,2025-11-07,C0199,18,Female,Study Desk,Furniture,1,213.87,213.87,West,UPI
+ORD00270,2025-11-07,C0037,22,Male,Keyboard,Electronics,2,30.4,60.8,North,UPI
+ORD00133,2025-11-07,C0259,18,Female,Wireless Mouse,Electronics,2,19.11,38.22,West,Card
+ORD00950,2025-11-07,C0277,59,Male,USB Hub,Electronics,1,25.38,25.38,North,UPI
+ORD00111,2025-11-07,C0187,40,Male,Jacket,Clothing,1,92.46,92.46,West,Net Banking
+ORD00280,2025-11-07,C0169,46,Female,Wireless Mouse,Electronics,2,18.63,37.26,East,UPI
+ORD00299,2025-11-08,C0015,22,Male,Office Chair,Furniture,2,137.32,274.64,East,UPI
+ORD00189,2025-11-08,C0159,37,Female,T-Shirt,Clothing,2,15.04,30.08,West,Card
+ORD00616,2025-11-08,C0318,70,Male,Water Bottle,Home & Kitchen,2,12.98,25.96,East,UPI
+ORD00383,2025-11-08,C0233,49,Female,Bedsheet,Home & Kitchen,1,28.79,28.79,South,UPI
+ORD00154,2025-11-08,C0247,36,Female,Mixer,Home & Kitchen,1,76.49,76.49,West,Card
+ORD01101,2025-11-09,C0131,24,Female,Study Desk,Furniture,2,194.45,388.9,South,UPI
+ORD00812,2025-11-09,C0062,39,Female,Jacket,Clothing,3,81.94,245.82,East,Net Banking
+ORD00657,2025-11-09,C0037,52,Male,Study Desk,Furniture,1,193.91,193.91,South,Card
+ORD00712,2025-11-09,C0232,23,Male,Headphones,Electronics,3,44.02,132.06,West,UPI
+ORD00256,2025-11-09,C0073,44,Female,Jacket,Clothing,1,90.81,90.81,South,Cash
+ORD00296,2025-11-10,C0145,37,Male,Jacket,Clothing,2,81.73,163.46,South,Cash
+ORD01154,2025-11-10,C0123,43,Female,Wireless Mouse,Electronics,1,18.29,18.29,West,UPI
+ORD00707,2025-11-10,C0236,39,Male,Headphones,Electronics,1,44.07,44.07,East,UPI
+ORD00093,2025-11-10,C0093,40,Male,T-Shirt,Clothing,1,15.2,15.2,West,Card
+ORD00755,2025-11-11,C0347,24,Male,Bookshelf,Furniture,2,128.13,256.26,East,UPI
+ORD00167,2025-11-11,C0160,50,Male,Wireless Mouse,Electronics,3,18.33,54.99,South,Card
+ORD00208,2025-11-12,C0040,59,Female,Jacket,Clothing,4,83.01,332.04,South,Card
+ORD00507,2025-11-12,C0052,47,Male,Cookware Set,Home & Kitchen,2,53.66,107.32,North,Net Banking
+ORD00334,2025-11-13,C0229,39,Female,T-Shirt,Clothing,2,15.37,30.74,East,UPI
+ORD00239,2025-11-13,C0189,34,Male,USB Hub,Electronics,1,24.87,24.87,North,Net Banking
+ORD01043,2025-11-14,C0234,24,Female,USB Hub,Electronics,5,24.02,120.1,East,UPI
+ORD00664,2025-11-14,C0348,27,Male,Study Desk,Furniture,4,193.96,775.84,South,Cash
+ORD00439,2025-11-14,C0003,46,Male,T-Shirt,Clothing,4,14.61,58.44,West,Card
+ORD01128,2025-11-15,C0252,51,Male,Desk Lamp,Furniture,4,42.4,169.6,West,Net Banking
+ORD00136,2025-11-16,C0252,18,Female,Bedsheet,Home & Kitchen,1,28.47,28.47,South,UPI
+ORD00652,2025-11-16,C0153,38,Male,Office Chair,Furniture,1,142.12,142.12,South,Net Banking
+ORD00752,2025-11-16,C0145,35,Female,Bedsheet,Home & Kitchen,3,30.5,91.5,West,Cash
+ORD00029,2025-11-16,C0350,30,Male,Jacket,Clothing,1,82.3,82.3,South,Cash
+ORD00935,2025-11-16,C0166,21,Female,Keyboard,Electronics,1,31.99,31.99,East,Net Banking
+ORD00194,2025-11-16,C0178,48,Female,Bookshelf,Furniture,1,121.74,121.74,East,UPI
+ORD01041,2025-11-17,C0281,26,Female,T-Shirt,Clothing,2,15.25,30.5,West,Net Banking
+ORD00915,2025-11-17,C0218,40,Male,Wireless Mouse,Electronics,3,17.55,52.65,South,Net Banking
+ORD01033,2025-11-17,C0341,30,Male,Water Bottle,Home & Kitchen,1,12.88,12.88,East,Cash
+ORD00123,2025-11-17,C0032,18,Male,Jacket,Clothing,2,86.17,172.34,East,Net Banking
+ORD00165,2025-11-17,C0108,24,Male,Keyboard,Electronics,1,29.88,29.88,East,UPI
+ORD00741,2025-11-18,C0094,35,Female,T-Shirt,Clothing,5,14.96,74.8,North,Cash
+ORD01035,2025-11-19,C0074,27,Female,USB Hub,Electronics,3,24.49,73.47,North,UPI
+ORD00218,2025-11-19,C0293,44,Female,T-Shirt,Clothing,3,15.84,47.52,West,Card
+ORD01026,2025-11-19,C0032,18,Female,Headphones,Electronics,3,47.36,142.08,West,UPI
+ORD00588,2025-11-20,C0215,41,Female,Bedsheet,Home & Kitchen,2,31.34,62.68,West,Card
+ORD00396,2025-11-20,C0211,33,Female,Water Bottle,Home & Kitchen,1,12.79,12.79,East,Cash
+ORD00986,2025-11-20,C0032,42,Female,Sneakers,Clothing,1,70.98,70.98,East,Net Banking
+ORD00430,2025-11-21,C0185,42,Female,Desk Lamp,Furniture,3,40.04,120.12,West,Net Banking
+ORD00137,2025-11-21,C0099,33,Female,Water Bottle,Home & Kitchen,3,12.17,36.51,South,Cash
+ORD00376,2025-11-21,C0065,24,Female,Sneakers,Clothing,2,68.99,137.98,East,UPI
+ORD00952,2025-11-22,C0206,33,Male,Study Desk,Furniture,1,210.13,210.13,South,Cash
+ORD00273,2025-11-22,C0208,30,Male,Bedsheet,Home & Kitchen,1,26.3,26.3,East,UPI
+ORD00306,2025-11-23,C0250,44,Male,Cookware Set,Home & Kitchen,2,58.78,117.56,North,Net Banking
+ORD00318,2025-11-24,C0215,41,Female,Keyboard,Electronics,1,33.77,33.77,North,Cash
+ORD00799,2025-11-24,C0151,37,Male,Headphones,Electronics,4,45.93,183.72,South,Cash
+ORD00117,2025-11-24,C0058,33,Male,Keyboard,Electronics,4,32.57,130.28,East,UPI
+ORD01002,2025-11-25,C0094,59,Female,Sneakers,Clothing,1,64.62,64.62,East,UPI
+ORD00574,2025-11-26,C0153,37,Male,Desk Lamp,Furniture,3,42.12,126.36,East,Card
+ORD00043,2025-11-26,C0203,35,Male,Mixer,Home & Kitchen,5,80.73,403.65,East,Net Banking
+ORD00632,2025-11-26,C0262,21,Male,Study Desk,Furniture,3,206.19,618.57,West,Net Banking
+ORD01105,2025-11-26,C0017,48,Male,Wireless Mouse,Electronics,3,17.88,53.64,East,UPI
+ORD01080,2025-11-26,C0286,35,Female,Bedsheet,Home & Kitchen,1,25.31,25.31,East,UPI
+ORD00989,2025-11-27,C0307,54,Female,T-Shirt,Clothing,2,13.72,27.44,West,Card
+ORD00268,2025-11-27,C0014,39,Female,Mixer,Home & Kitchen,3,71.94,215.82,North,Cash
+ORD00817,2025-11-27,C0208,27,Male,Desk Lamp,Furniture,1,36.5,36.5,West,Net Banking
+ORD01064,2025-11-27,C0239,40,Female,Keyboard,Electronics,5,28.82,144.1,West,Net Banking
+ORD01082,2025-11-27,C0077,37,Male,Bookshelf,Furniture,3,129.42,388.26,East,Card
+ORD00904,2025-11-27,C0145,33,Female,Mixer,Home & Kitchen,4,74.95,299.8,West,Net Banking
+ORD00997,2025-11-28,C0054,46,Male,USB Hub,Electronics,2,25.81,51.62,East,Card
+ORD00236,2025-11-28,C0211,34,Female,Water Bottle,Home & Kitchen,3,11.5,34.5,South,UPI
+ORD00589,2025-11-28,C0018,33,Female,Bedsheet,Home & Kitchen,3,29.06,87.18,North,Cash
+ORD00100,2025-11-28,C0076,37,Male,Study Desk,Furniture,2,223.3,446.6,North,Card
+ORD00486,2025-11-28,C0145,35,Male,Jeans,Clothing,4,45.31,181.24,West,Cash
+ORD00861,2025-11-30,C0289,39,Female,Cookware Set,Home & Kitchen,1,52.16,52.16,West,UPI
+ORD00155,2025-11-30,C0328,21,Male,Headphones,Electronics,4,48.85,195.4,West,Net Banking
+ORD00586,2025-12-01,C0217,31,Male,Jacket,Clothing,2,82.51,165.02,East,Cash
+ORD00451,2025-12-01,C0043,36,Male,USB Hub,Electronics,1,26.79,26.79,North,Cash
+ORD00463,2025-12-02,C0309,42,Male,Jacket,Clothing,1,78.65,78.65,South,Net Banking
+ORD00877,2025-12-02,C0102,19,Male,Bookshelf,Furniture,3,129.24,387.72,West,Card
+ORD01077,2025-12-02,C0217,32,Male,Sneakers,Clothing,1,66.01,66.01,West,Net Banking
+ORD00892,2025-12-02,C0333,27,Female,Bedsheet,Home & Kitchen,2,25.88,51.76,North,Net Banking
+ORD00483,2025-12-03,C0197,30,Male,Cookware Set,Home & Kitchen,2,51.95,103.9,West,Net Banking
+ORD00760,2025-12-03,C0205,18,Male,Jeans,Clothing,2,40.98,81.96,South,UPI
+ORD01168,2025-12-04,C0255,32,Male,Keyboard,Electronics,4,32.45,129.8,South,Card
+ORD00508,2025-12-04,C0183,35,Male,Jacket,Clothing,2,86.12,172.24,North,Net Banking
+ORD00033,2025-12-04,C0052,23,Male,Study Desk,Furniture,1,214.65,214.65,East,UPI
+ORD00032,2025-12-05,C0047,40,Female,Keyboard,Electronics,2,30.92,61.84,South,Net Banking
+ORD00184,2025-12-05,C0271,45,Female,Jeans,Clothing,4,41.42,165.68,West,Cash
+ORD00764,2025-12-05,C0229,28,Female,Cookware Set,Home & Kitchen,2,54.54,109.08,South,Cash
+ORD00305,2025-12-05,C0327,40,Female,Cookware Set,Home & Kitchen,2,55.94,111.88,North,Net Banking
+ORD00187,2025-12-05,C0348,50,Female,Mixer,Home & Kitchen,2,78.54,157.08,West,Card
+ORD00793,2025-12-06,C0094,23,Female,Headphones,Electronics,2,41.5,83.0,West,UPI
+ORD00317,2025-12-06,C0115,23,Female,Keyboard,Electronics,4,31.02,124.08,East,Card
+ORD01044,2025-12-06,C0059,39,Male,Study Desk,Furniture,3,205.14,615.42,North,Card
+ORD00313,2025-12-06,C0135,27,Male,Wireless Mouse,Electronics,1,18.43,18.43,South,Cash
+ORD00179,2025-12-06,C0018,18,Female,Water Bottle,Home & Kitchen,1,11.08,11.08,South,UPI
+ORD01198,2025-12-07,C0105,35,Male,Bedsheet,Home & Kitchen,3,26.36,79.08,East,Cash
+ORD00822,2025-12-07,C0331,18,Female,Jeans,Clothing,2,41.62,83.24,East,Card
+ORD00028,2025-12-08,C0024,33,Male,Wireless Mouse,Electronics,1,16.69,16.69,East,UPI
+ORD00176,2025-12-08,C0166,21,Male,Sneakers,Clothing,1,64.42,64.42,South,Cash
+ORD00206,2025-12-08,C0198,32,Female,Jacket,Clothing,5,80.92,404.6,West,UPI
+ORD01178,2025-12-09,C0214,50,Male,Cookware Set,Home & Kitchen,2,61.17,122.34,East,Cash
+ORD00444,2025-12-09,C0132,34,Male,Wireless Mouse,Electronics,1,17.21,17.21,North,Card
+ORD00227,2025-12-09,C0216,39,Female,Jacket,Clothing,1,86.92,86.92,North,UPI
+ORD00395,2025-12-11,C0020,18,Male,Keyboard,Electronics,2,33.55,67.1,South,UPI
+ORD01113,2025-12-11,C0302,25,Male,Desk Lamp,Furniture,1,35.31,35.31,East,Card
+ORD01087,2025-12-12,C0134,33,Male,Wireless Mouse,Electronics,4,16.39,65.56,East,Cash
+ORD01173,2025-12-13,C0190,33,Female,Wireless Mouse,Electronics,2,17.11,34.22,South,Cash
+ORD00181,2025-12-13,C0324,22,Female,Desk Lamp,Furniture,2,40.94,81.88,South,Card
+ORD01182,2025-12-13,C0159,27,Male,Sneakers,Clothing,2,61.33,122.66,West,Cash
+ORD00228,2025-12-13,C0002,26,Male,Keyboard,Electronics,2,34.67,69.34,East,UPI
+ORD00872,2025-12-14,C0166,34,Female,Wireless Mouse,Electronics,2,19.22,38.44,East,Net Banking
+ORD00152,2025-12-14,C0108,46,Male,Sneakers,Clothing,2,65.02,130.04,East,Net Banking
+ORD00025,2025-12-14,C0317,27,Female,Office Chair,Furniture,1,146.93,146.93,North,UPI
+ORD01108,2025-12-14,C0158,56,Female,Keyboard,Electronics,3,31.81,95.43,East,UPI
+ORD00818,2025-12-14,C0023,34,Male,Headphones,Electronics,2,47.11,94.22,North,Cash
+ORD00076,2025-12-16,C0149,40,Female,Bookshelf,Furniture,5,128.38,641.9,North,Cash
+ORD00421,2025-12-16,C0033,36,Male,Water Bottle,Home & Kitchen,4,11.21,44.84,South,Net Banking
+ORD00356,2025-12-17,C0339,35,Male,Sneakers,Clothing,2,61.96,123.92,East,Cash
+ORD00467,2025-12-17,C0242,30,Male,USB Hub,Electronics,2,24.99,49.98,East,Net Banking
+ORD00443,2025-12-17,C0021,21,Male,Wireless Mouse,Electronics,3,18.74,56.22,East,Cash
+ORD00215,2025-12-17,C0221,35,Male,Sneakers,Clothing,2,67.56,135.12,North,Cash
+ORD00938,2025-12-17,C0214,33,Male,Water Bottle,Home & Kitchen,3,12.39,37.17,South,Card
+ORD00099,2025-12-17,C0344,34,Female,Study Desk,Furniture,3,213.99,641.97,South,UPI
+ORD00843,2025-12-17,C0194,36,Female,Keyboard,Electronics,1,32.52,32.52,East,Cash
+ORD00015,2025-12-18,C0161,49,Female,Headphones,Electronics,4,47.43,189.72,South,Net Banking
+ORD01070,2025-12-19,C0011,50,Male,Jeans,Clothing,3,43.54,130.62,East,Cash
+ORD00230,2025-12-19,C0346,35,Female,Headphones,Electronics,1,44.76,44.76,West,Net Banking
+ORD00034,2025-12-19,C0259,18,Male,Office Chair,Furniture,2,160.26,320.52,East,Net Banking
+ORD00191,2025-12-19,C0299,24,Female,T-Shirt,Clothing,5,16.32,81.6,West,Net Banking
+ORD00820,2025-12-20,C0103,35,Male,Water Bottle,Home & Kitchen,1,11.81,11.81,North,UPI
+ORD00415,2025-12-20,C0138,23,Male,Jeans,Clothing,1,46.33,46.33,West,UPI
+ORD00004,2025-12-21,C0266,40,Female,Office Chair,Furniture,4,155.33,621.32,South,UPI
+ORD01123,2025-12-21,C0160,22,Female,Water Bottle,Home & Kitchen,4,11.52,46.08,East,Cash
+ORD00791,2025-12-21,C0048,32,Female,Office Chair,Furniture,2,151.9,303.8,West,UPI
+ORD00182,2025-12-21,C0279,35,Male,Jeans,Clothing,2,41.47,82.94,East,Card
+ORD00988,2025-12-22,C0336,30,Male,Office Chair,Furniture,1,153.57,153.57,East,Cash
+ORD00509,2025-12-22,C0006,43,Female,Headphones,Electronics,3,49.02,147.06,North,Card
+ORD01138,2025-12-22,C0286,21,Male,Cookware Set,Home & Kitchen,3,51.94,155.82,West,Cash
+ORD00090,2025-12-23,C0228,28,Female,Jeans,Clothing,2,45.13,90.26,East,Net Banking
+ORD00171,2025-12-23,C0217,31,Female,Mixer,Home & Kitchen,4,70.67,282.68,West,Card
+ORD00294,2025-12-23,C0073,52,Female,T-Shirt,Clothing,2,13.93,27.86,West,Card
+ORD01079,2025-12-23,C0213,19,Female,Cookware Set,Home & Kitchen,2,60.99,121.98,North,UPI
+ORD01005,2025-12-24,C0346,35,Female,Study Desk,Furniture,1,206.05,206.05,North,Card
+ORD00066,2025-12-24,C0090,38,Male,Headphones,Electronics,2,48.26,96.52,South,UPI
+ORD00871,2025-12-24,C0328,26,Male,Water Bottle,Home & Kitchen,1,11.77,11.77,East,Card
+ORD00975,2025-12-25,C0179,18,Male,Jeans,Clothing,4,44.29,177.16,North,Card
+ORD00234,2025-12-25,C0086,52,Male,T-Shirt,Clothing,2,14.83,29.66,West,Cash
+ORD00943,2025-12-26,C0064,43,Male,Wireless Mouse,Electronics,1,17.83,17.83,North,Card
+ORD00131,2025-12-26,C0207,38,Female,Water Bottle,Home & Kitchen,5,13.32,66.6,West,Card
+ORD01040,2025-12-26,C0217,36,Male,Jacket,Clothing,3,77.98,233.94,North,Card
+ORD01151,2025-12-26,C0283,22,Female,Study Desk,Furniture,2,189.41,378.82,East,Net Banking
+ORD01084,2025-12-26,C0139,37,Female,Water Bottle,Home & Kitchen,3,10.97,32.91,South,Net Banking
+ORD00985,2025-12-27,C0083,26,Male,Mixer,Home & Kitchen,2,79.83,159.66,South,Cash
+ORD00399,2025-12-27,C0185,30,Male,T-Shirt,Clothing,3,15.41,46.23,East,Cash
+ORD01001,2025-12-27,C0325,55,Female,Jacket,Clothing,5,82.81,414.05,North,Card
+ORD01092,2025-12-28,C0167,18,Female,Office Chair,Furniture,2,160.33,320.66,West,Net Banking
+ORD00569,2025-12-28,C0190,42,Female,T-Shirt,Clothing,5,16.73,83.65,West,Card
+ORD00078,2025-12-28,C0281,32,Male,Mixer,Home & Kitchen,2,81.34,162.68,East,Card
+ORD00307,2025-12-29,C0097,43,Male,USB Hub,Electronics,3,22.09,66.27,East,Net Banking
+ORD01175,2025-12-30,C0126,39,Female,Water Bottle,Home & Kitchen,2,13.29,26.58,West,UPI
+ORD00367,2025-12-30,C0225,50,Male,T-Shirt,Clothing,1,15.34,15.34,South,Cash
+ORD00226,2025-12-30,C0057,37,Female,Mixer,Home & Kitchen,4,82.18,328.72,East,Card
+ORD00862,2025-12-30,C0290,53,Female,Mixer,Home & Kitchen,2,73.91,147.82,South,Card
+ORD00852,2025-12-30,C0238,19,Male,Jeans,Clothing,5,39.84,199.2,West,UPI
+ORD00417,2025-12-31,C0043,25,Male,Sneakers,Clothing,1,63.61,63.61,North,Cash
+ORD00162,2025-12-31,C0240,45,Male,Water Bottle,Home & Kitchen,2,11.05,22.1,South,Card
+ORD00316,2025-12-31,C0091,41,Female,Keyboard,Electronics,2,34.94,69.88,West,UPI
+ORD00400,2025-12-31,C0158,25,Male,Cookware Set,Home & Kitchen,2,50.24,100.48,South,UPI
+ORD00757,2025-12-31,C0336,41,Female,T-Shirt,Clothing,1,14.11,14.11,West,Card
+ORD00682,2025-12-31,C0140,55,Male,Bookshelf,Furniture,4,123.45,493.8,North,Card
